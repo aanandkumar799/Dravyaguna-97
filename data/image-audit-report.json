@@ -1,13 +1,13 @@
 {
-  "generated_at": "Sat 2026-12-05 12:35 PM IST (UTC+05:30)",
+  "generated_at": "Sat 2026-12-05 1:45 PM IST (UTC+05:30)",
   "source_manifest": "data/curated-image-manifest.json",
   "manifest_version": 6,
   "plants_checked": 97,
   "slots_checked": 873,
-  "filled_slots": 378,
+  "filled_slots": 395,
   "status_counts": {
-    "verified-local": 378,
-    "missing-queued": 495
+    "verified-local": 395,
+    "missing-queued": 478
   },
-  "unresolved_count": 495
+  "unresolved_count": 478
 }
