@@ -9,7 +9,7 @@ DB=ROOT/"data"/"plants"
 INDEX=ROOT/"plant-index.json"
 BASE="https://aanandkumar799.github.io/Dravyaguna-97/"
 REQUIRED=["identity","classification","identification","dravya_guna","therapeutics","classical_reference","student","metadata"]
-PUBLIC_PAGES=["index.html","plants.html","compare.html","quiz.html","viva.html","rasa.html","reference-library.html","practical-lab.html","references.html","supplementary.html","sources-review.html","404.html"]
+PUBLIC_PAGES=["index.html","plants.html","compare.html","quiz.html","viva.html","rasa.html","reference-library.html","practical-lab.html","formulations.html","references.html","supplementary.html","sources-review.html","404.html"]
 
 records=[]
 for path in sorted(DB.glob("*.json")):

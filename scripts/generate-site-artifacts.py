@@ -205,7 +205,7 @@ for plant in canonical:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(static_plant_html(plant), encoding="utf-8")
 
-urls=[BASE,BASE+"plants.html",BASE+"compare.html",BASE+"quiz.html",BASE+"viva.html",BASE+"progress.html",BASE+"rasa.html",BASE+"reference-library.html",BASE+"practical-lab.html",BASE+"references.html",BASE+"sources-review.html"]+[BASE+"plants/"+quote(pid,safe="")+"/" for pid in ids]
+urls=[BASE,BASE+"plants.html",BASE+"compare.html",BASE+"quiz.html",BASE+"viva.html",BASE+"progress.html",BASE+"rasa.html",BASE+"reference-library.html",BASE+"practical-lab.html",BASE+"formulations.html",BASE+"references.html",BASE+"sources-review.html"]+[BASE+"plants/"+quote(pid,safe="")+"/" for pid in ids]
 sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f"  <url><loc>{escape(u)}</loc></url>\n" for u in urls)+'</urlset>\n'
 (ROOT/"sitemap.xml").write_text(sitemap,encoding="utf-8")
 (ROOT/"robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: "+BASE+"sitemap.xml\n",encoding="utf-8")
@@ -239,7 +239,8 @@ if plants_page.exists():
     </details>'''
     h = re.sub(r'<(section|details) class="crawlable-plant-index".*?</(section|details)>', lambda m: crawlable, h, count=1, flags=re.S) if 'class="crawlable-plant-index"' in h else h.replace('</main>', crawlable + '</main>', 1)
     crawlable_style = '<style id="crawlable-index-style">.crawlable-plant-index{border:1px solid rgba(128,160,140,.35);border-radius:14px;padding:4px 16px;margin-top:22px;background:transparent;color:inherit}.crawlable-plant-index summary{cursor:pointer;font-weight:700;padding:10px 0;list-style-position:inside}.crawlable-plant-index ul{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;padding:0;list-style:none}.crawlable-plant-index li a{display:inline-block;padding:4px 10px;border:1px solid rgba(128,160,140,.35);border-radius:999px;font-size:.85rem;color:inherit;text-decoration:none}.crawlable-plant-index li a:hover{border-color:currentColor}</style>'
-    h = re.sub(r'<style[^>]*>\.crawlable-plant-index\{.*?</style>|<style id="crawlable-index-style">.*?</style>', '', h, flags=re.S)
+    h = re.sub(r'(?:<style[^>]*>\.crawlable-plant-index\{.*?</style>|<style id="crawlable-index-style">.*?</style>)\n?', '', h, flags=re.S)
+    h = re.sub(r'\n{3,}(?=</head>|<style id="crawlable-index-style">)', '\n', h)
     h = h.replace('</head>', crawlable_style + '\n</head>', 1)
     plants_page.write_text(h, encoding="utf-8")
 
