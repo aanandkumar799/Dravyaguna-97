@@ -9964,13 +9964,15 @@
       "plant_name": "Rasna",
       "botanical_name": "Pluchea lanceolata (DC.) C.B.Clarke",
       "part": "whole_plant",
-      "image_path": "",
-      "source_url": "",
-      "source_name": "",
-      "license": "",
-      "author": "",
-      "verified_botanical_name": "",
-      "verification_status": "missing-queued"
+      "image_path": "images/plants/rasna/whole_plant/image.jpg",
+      "source_url": "https://www.inaturalist.org/observations/242742200",
+      "source_name": "iNaturalist",
+      "license": "CC BY 4.0",
+      "author": "Ludovic Trochadero",
+      "verified_botanical_name": "Pluchea lanceolata (DC.) C.B.Clarke",
+      "verification_status": "verified-local",
+      "source_media_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432764963/original.jpeg",
+      "title": "iNaturalist photo 432764963 (Jodhpur, Rajasthan)"
     },
     {
       "plant_id": "rasna",
