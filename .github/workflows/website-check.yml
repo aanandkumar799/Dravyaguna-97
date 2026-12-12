@@ -99,7 +99,8 @@ jobs:
           enforce_https: false
           disable_external: false
           # NCISM blocks automated link probes with HTTP 409; keep these official references without failing the health check.
-          ignore_url_re: "^https://((www\\.)?(ncismindia\\.org|ccras\\.nic\\.in|pcimh\\.gov\\.in|portal\\.pcimh\\.gov\\.in|esic\\.nic\\.in|mdpi\\.com|carakasamhitaonline\\.com|paruluniversity\\.ac\\.in)|mpns\\.science\\.kew\\.org|powo\\.science\\.kew\\.org)/.*$"
+          # sdach.ac.in: SSL certificate expired 2026-12-07; skip it until the college renews it.
+          ignore_url_re: "^https://((www\\.)?(ncismindia\\.org|ccras\\.nic\\.in|pcimh\\.gov\\.in|portal\\.pcimh\\.gov\\.in|esic\\.nic\\.in|mdpi\\.com|carakasamhitaonline\\.com|paruluniversity\\.ac\\.in|sdach\\.ac\\.in)|mpns\\.science\\.kew\\.org|powo\\.science\\.kew\\.org)/.*$"
           # Deploy converts plant JPG/PNG images to WebP (scripts/optimize-deploy-images.py), so absolute
           # og:image links in the repo HTML must be checked against the deployed .webp files.
           swap_urls: '{"^(https://aanandkumar799\\.github\\.io/Dravyaguna-97/images/plants/.+)\\.(jpe?g|png)$": "\\1.webp"}'
