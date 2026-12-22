@@ -16,10 +16,12 @@
       "Subhiksha"
     ],
     "synonyms": [
-      "Tamrapushpi",
-      "Bahupushpi",
-      "Vahnijwala",
-      "Subhiksha"
+      "धातुपुष्पी",
+      "ताम्रपुष्पी",
+      "कुञ्जरा",
+      "सुभिक्षा",
+      "बहुपुष्पी",
+      "वह्निज्वाला"
     ]
   },
   "classification": {
@@ -116,17 +118,30 @@
       "dosage_form": "arishta",
       "indication": "",
       "reference": "AFI"
+    },
+    {
+      "name": "Brihat Gangadhara Churna",
+      "dosage_form": "churna",
+      "indication": "",
+      "reference": "Ayurvedic Pharmacopoeia of India, Part I, Vol. I"
     }
   ],
   "classical_reference": {
     "shlokas": [
-      "धातकी कटुका शीता मृदुकृत्तुवरा लघुः ।\nतृष्णातीसारपित्तास्रविषक्रिमिविसर्पजित् ॥"
+      "धातकी धातुपुष्पी च ताम्रपुष्पी च कुञ्जरा ।\nसुभिक्षा बहुपुष्पी च वह्निज्वाला च सा स्मृता ॥",
+      "धातकी कटुका शीता मृदुकृत्तुवरा लघुः ।\nतृष्णाऽतीसारपित्तास्रविषक्रिमिविसर्पजित् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga"
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, हरीतक्यादिवर्ग, धातकी १६३–१६४ (ई-निघण्टु); अन्य डिजिटल/मुद्रित क्रम १८६–१८७; पाठभेद दर्ज।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.९ — सन्धानिय-महाकषाय",
+      "चरकसंहिता, सूत्रस्थान ४.१५ — पुरीषसंग्रहणीय-महाकषाय में धातकीपुष्प; उसी अध्याय की मूत्रविरजनीय सूची में धातकी-पुष्प",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.४५ — प्रियङ्ग्वादि-गण",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.४६ — अम्बष्ठादि-गण",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.४७ — गणों के गुण-कर्म"
+    ],
+    "shloka_reference_status": "Bhavaprakasha verses 163–164 in e-Nighantu; other digital/printed sequence 186–187; text variants noted.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

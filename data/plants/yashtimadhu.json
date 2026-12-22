@@ -18,11 +18,12 @@
       "Malayalam: Irattimadhuram"
     ],
     "synonyms": [
-      "Madhuka",
-      "Klitaka",
-      "Yashtyahva",
-      "Madhuvana",
-      "Jalamadhuka"
+      "यष्टीमधुक",
+      "क्लीतक",
+      "मधुक",
+      "यष्टिका",
+      "मधुयष्टी",
+      "यष्ट्याह्व"
     ]
   },
   "classification": {
@@ -103,8 +104,8 @@
       "Swarya",
       "Vranaropana"
     ],
-    "dose": "Churna 2–4 g",
-    "anupana": "Ksheera (milk) or Madhu (honey)",
+    "dose": "चूर्ण २–४ ग्राम",
+    "anupana": "",
     "duration": "",
     "precautions": "Prolonged or high intake of glycyrrhizin-containing preparations may cause sodium retention, hypokalaemia and blood-pressure effects; use cautiously in susceptible individuals.",
     "contraindications": "Avoid unsupervised prolonged/high-dose use in hypertension, significant cardiovascular/renal disease or hypokalaemia."
@@ -128,12 +129,18 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "यष्टी हिमा गुरुः स्वाद्वी चक्षुष्या बलवर्णकृत्।\nसुस्निग्धा शुक्रला केश्या स्वर्या पित्तानिलास्रजित्।\nव्रणशोथविषच्छर्दितृष्णाग्लानिक्षयापहा॥"
+      "यष्टीमधु तथा यष्टीमधुकं क्लीतकं तथा ।\nअन्यत्क्लीतनकं तत्तु भवेत्तोये मधूलिका ॥",
+      "यष्टी हिमा गुरुः स्वाद्वी चक्षुष्या बलवर्णकृत् ।\nसुस्निग्धा शुक्रला केश्या स्वर्या पित्तानिलास्रजित् ।\nव्रणशोथविषच्छर्दितृष्णाग्लानिक्षयापहा ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga; exact verse/edition requires verification"
+      "भावप्रकाशनिघण्टु, हरीतक्यादिवर्ग, यष्टिमधु १२८–१२९ (ई-निघण्टु/NIIMH क्रम; मुद्रित पाठ में १४५–१४६)"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.९",
+      "चरकसंहिता, सूत्रस्थान २५.४०",
+      "चरकसंहिता, चिकित्सास्थान १.३.३०–३१",
+      "चरकसंहिता, चिकित्सास्थान ११.३३"
+    ],
     "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

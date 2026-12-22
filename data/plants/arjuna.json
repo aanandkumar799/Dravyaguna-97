@@ -104,7 +104,7 @@
       "hridya"
     ],
     "dose": "Twak churna 3–6 g; Kshirapaka 50–100 ml",
-    "anupana": "Milk (as Arjuna kshirapaka); ghee, jaggery or water as directed.",
+    "anupana": "",
     "duration": "",
     "precautions": "Strongly astringent; may cause constipation. Persons on cardiac, antihypertensive or anticoagulant medicines should use it only under medical supervision.",
     "contraindications": "Not a substitute for emergency cardiac care; avoid self-medication in acute chest pain, and use cautiously in Vibandha."
@@ -135,9 +135,11 @@
       "ककुभः शीतलो हृद्यः क्षतक्षयविषास्त्रजित् ।\nमेदोमेहव्रणान्हन्ति तुवरः कफपित्तहत् ॥२६॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga, verses 25–26 in the Jain Quantum searchable scan; edition numbering may vary."
+      "भावप्रकाशनिघण्टु, वटादिवर्ग, अर्जुन, श्लोक २३–२४ (एक उपलब्ध पाठ) / २५–२६ (अन्य उपलब्ध पाठ; संस्करणानुसार अंकन-भेद)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.१७ (समूह-सूचक ४३); चिकित्सास्थान २५.९५; अष्टाङ्गहृदय, सूत्रस्थान २.२–३ (ककुभ-पाठ)।"
+    ],
     "shloka_reference_status": "verified_text_location_edition_numbering_may_vary",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -213,7 +215,7 @@
     ],
     "useful_part": "bark",
     "dose": "Twak churna 3–6 g; Kshirapaka 50–100 ml",
-    "anupana": "Milk (as Arjuna kshirapaka); ghee, jaggery or water as directed.",
+    "anupana": "",
     "key_precautions": [
       "May cause constipation",
       "Interaction possible with cardiac and antihypertensive drugs",

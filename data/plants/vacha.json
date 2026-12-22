@@ -106,7 +106,7 @@
       "Unmadahara"
     ],
     "dose": "Churna 60–120 mg (API; after shodhana only); 1–2 g for vamana",
-    "anupana": "Madhu (honey) or Ksheera (milk) for Medhya use",
+    "anupana": "चरक चिकित्सास्थान १०.६४ में वचा मधुसंयुक्त — अतत्त्वाभिनिवेश-चिकित्सा का विशिष्ट प्रसंग; सामान्य अनूपान नहीं।",
     "duration": "",
     "precautions": "Ushna-Tikshna drug with emetic action in larger doses: use only in prescribed dose and preferably after shodhana. Avoid long-term or high-dose use; the β-asarone content of tetraploid (Indian) chemotypes is a safety concern. Use cautiously in Pitta disorders.",
     "contraindications": "Pregnancy and lactation, Raktapitta and bleeding states, Pitta-predominant conditions, and young children except in small classical doses under supervision."
@@ -145,12 +145,17 @@
   ],
   "classical_reference": {
     "shlokas": [
+      "वचा वचोग्रगन्धा षड्ग्रन्था गोलोमी शतपर्विका ।\nक्षुद्रपत्री च मङ्गल्या जटिलोग्रा च लोमशा ॥",
       "वचोग्रगन्धा कटुका तिक्तोष्णा वान्तिवह्निकृत् ।\nविबन्धाध्मानशूलघ्नी शकृन्मूत्रविशोधिनी ॥\nअपस्मारकफोन्मादभूतजन्त्वनिलान् हरेत् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga, Verse 102-103"
+      "भावप्रकाशनिघण्टु, हरीतक्यादिवर्ग, वचा ९१–९२ (ई-निघण्टु/CCRAS क्रम; अन्य डिजिटल पाठों में १०२–१०३)"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान १०.२५",
+      "चरकसंहिता, चिकित्सास्थान १०.२७",
+      "चरकसंहिता, चिकित्सास्थान १०.६४"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

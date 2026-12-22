@@ -64,7 +64,7 @@
       "vyavayi"
     ],
     "virya": "ushna",
-    "vipaka": "katu",
+    "vipaka": "madhura",
     "prabhava": "Yogavahi / Rasayana / Vedanasthapana",
     "karma": [
       "Yogavahi",
@@ -145,13 +145,20 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "वत्सनाभो अतिविषवत् ज्ञेयः कफविषापहः।\nबल्यो रसायनो वृष्यो वातजिच्च महागुणः॥"
+      "मुस्तकं पौष्करं क्रौञ्चं वत्सनाभं बलाहकम् ।\nकर्कटं कालकूटं च करवीरकसंज्ञकम् ॥\nपालकेन्द्रायुधं तैलं मेघकं कुशपुष्पकम् ।\nरोहिषं पुण्डरीकं च लाङ्गलक्यञ्जनाभकम् ॥\nसङ्कोचं मर्कटं शृङ्गीविषं हालाहलं तथा ।\nएवमादीनि चान्यानि मूलजानि स्थिराणि च ॥",
+      "चत्वारि वत्सनाभानि मुस्तके द्वे प्रकीर्तिते ।\nषट् चैव सर्षपाण्याहुः शेषाण्येकैकमेव तु ॥",
+      "सिन्दुवारसदृक्पत्रो वत्सनाभ्याकृतिस्तथा ।\nयत्पार्श्वे न तरोर्वृद्धिर्वत्सनाभः स भाषितः ॥",
+      "अमृतं स्यात् वत्सनाभो विषम् उग्रं महौषधम् ।\nगरलं मरणं नागं स्तोककं प्राणहारकम् ।\nगरलं स्थावरादि स्यात् प्रोक्तं चैकादशाह्वयम् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Dhatvadi Varga / Vishadi Section, Verse 208-210"
+      "भावप्रकाशनिघण्टु, धात्वादिवर्ग, विष-विषयक वर्णन: डिजिटल पाठों में श्लोक १९२/१९४; पाठ/क्रमांकन भेद, मुद्रित मिलान शेष।",
+      "राजनिघण्टु ५.२२२ — वत्सनाभ नामावली"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "A. Directly verified classical reference",
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान २३.११–१३",
+      "सुश्रुतसंहिता, कल्पस्थान २.५–६"
+    ],
+    "shloka_reference_status": "Cited digital passages verified; Bhavaprakasha numbering differs (192/194); no printed-edition check. Modern botanical identity is not established by these passages.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ],

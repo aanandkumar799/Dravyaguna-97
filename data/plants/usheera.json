@@ -19,10 +19,11 @@
       "Malayalam: Ramacham"
     ],
     "synonyms": [
-      "Veerana",
-      "Reshira",
-      "Sugandhimoolaka",
-      "Abhaya"
+      "वीरणमूल",
+      "नलद",
+      "अमृणाल",
+      "सेव्य",
+      "समगन्धिक"
     ]
   },
   "classification": {
@@ -95,18 +96,20 @@
       "root"
     ],
     "indications": [
-      "Daha",
-      "Trishna",
-      "Jwara",
-      "Mutrakrichha",
-      "Visha"
+      "ज्वर",
+      "तृष्णा",
+      "मूत्रकृच्छ्र",
+      "व्रण"
     ],
     "therapeutic_actions": [
-      "Cooling",
-      "Aromatic",
-      "Traditional diuretic context"
+      "पाचन",
+      "पित्तघ्न",
+      "स्तम्भन",
+      "वातघ्न",
+      "देहक्लान्तिहर",
+      "कफ-पित्तहर"
     ],
-    "dose": "Churna 3–6 g (API); Hima/Phanta 50–100 ml",
+    "dose": "चूर्ण ३–६ ग्राम, फाण्ट/हिम बनाने हेतु (API)",
     "anupana": "",
     "duration": "",
     "precautions": "Use authenticated root; avoid presenting traditional diuretic descriptions as established clinical efficacy.",
@@ -114,22 +117,13 @@
   },
   "formulations": [
     {
-      "name": "Ushirasava",
-      "dosage_form": "Asava",
-      "indication": "Raktapitta, Daha",
-      "reference": "AFI"
+      "name": "उशीरासव"
     },
     {
-      "name": "Chandanasava",
-      "dosage_form": "Asava",
-      "indication": "Mutrakrichhra, Prameha",
-      "reference": "AFI"
+      "name": "योगराजगुग्गुलु"
     },
     {
-      "name": "Shadanga Paniya",
-      "dosage_form": "Paniya (Kwatha)",
-      "indication": "Jwara, Trishna",
-      "reference": "AFI"
+      "name": "षडङ्ग क्वाथचूर्ण"
     }
   ],
   "classical_reference": {
@@ -137,9 +131,16 @@
       "उशीरं पाचनं शीतं स्तम्भनं लघु तिक्तकम्।\nमधुरं ज्वरहृद्वान्तिमदनुत् कफपित्तहृत्॥\nतृष्णास्रविषवीसर्पदाहकृच्छ्रव्रणापहम्॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Karpuradi Varga"
+      "भावप्रकाशनिघण्टुः, पूर्वखण्ड, मिश्रप्रकरण, कर्पूरादिवर्ग, वीरण/उशीर, श्लोक ७३–७४ (e-Nighaṇṭu क्रम; संस्करणानुसार संख्या बदल सकती है)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.१० — कोशीर पाठ-भेद सहित।",
+      "चरकसंहिता, सूत्रस्थान ४.१२।",
+      "चरकसंहिता, सूत्रस्थान ४.१४।",
+      "चरकसंहिता, सूत्रस्थान ४.१७।",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.२४–२५।",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.३९–४०।"
+    ],
     "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -205,7 +206,7 @@
       "Jwara"
     ],
     "useful_part": "root",
-    "dose": "Churna 3–6 g (API); Hima/Phanta 50–100 ml",
+    "dose": "चूर्ण ३–६ ग्राम, फाण्ट/हिम बनाने हेतु (API)",
     "anupana": "",
     "key_precautions": [
       "Authenticate root material",

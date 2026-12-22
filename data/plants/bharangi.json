@@ -16,10 +16,14 @@
       "Telugu: Gaṇṭubhāraṅgi"
     ],
     "synonyms": [
-      "Angaravalli",
-      "Bhargi",
-      "Brahmani",
-      "Kasaghni"
+      "अङ्गारवल्ली",
+      "भार्गी",
+      "ब्राह्मणी",
+      "कासघ्नी",
+      "भृगुभवा",
+      "पद्मा",
+      "फञ्जी",
+      "ब्राह्मणयष्टिका"
     ]
   },
   "classification": {
@@ -116,10 +120,23 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shlokas": [
+      "भार्गी भृगुभवा पद्मा फञ्जी ब्राह्मणयष्टिका ।\nभार्गी रूक्षा कटुस्तिक्ता रुच्योष्णा पाचनी लघुः ॥१६०॥",
+      "दीपनी तुवरा गुल्मरक्तनुन्नाशयेद् ध्रुवम् ।\nशोथकासकफश्वासपीनसज्वरमारुतान् ॥१६१॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टु, हरीतक्यादिवर्ग १६०–१६१; edition numbering may vary.",
+      "कैयदेवनिघण्टु, ओषधिवर्ग ११३४–११३६",
+      "धन्वन्तरिनिघण्टु, गुडूच्यादिवर्ग ७५–७७",
+      "मदनपालनिघण्टु, अभयादिवर्ग २०६–२०७",
+      "राजनिघण्टु, पिप्पल्यादिवर्ग १४९–१५१"
+    ],
+    "samhita_references": [
+      "सुश्रुतसंहिता — पिप्पल्यादिगण समूह-सन्दर्भ",
+      "चरकसंहिता, चिकित्सास्थान २१ — श्वास-प्रसंग",
+      "सुश्रुतसंहिता, उत्तरतन्त्र ६१/३८–४० — अपस्मार-प्रसंग"
+    ],
+    "shloka_reference_status": "Bhavaprakasha verses 160–161 and listed Samhita contexts added from dossier; numbering may vary.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

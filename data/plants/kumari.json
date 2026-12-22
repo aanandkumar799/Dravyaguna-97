@@ -126,13 +126,15 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "कुमारी भेदनी शीता तिक्ता नेत्र्या रसायनी। मधुरा बृंहणी बल्या वृष्या वातविषप्रणुत्॥\nगुल्मप्लीहयकृद्वृद्धिकफज्वरहरी हरेत्। ग्रन्थ्यग्निदग्धविस्फोटपित्तरक्तत्वगामयान्॥"
+      "कुमारी गृहकन्या च कन्या घृतकुमारिका । कुमारी भेदनी शीता तिक्ता नेत्र्या रसायनी । मधुरा बृंहणी बल्या वृष्या वातविषप्रणुत् ॥ गुल्मप्लीहयकृद्वृद्धिकफज्वरहरी हरेत् । ग्रन्थ्यग्निदग्धविस्फोटपित्तरक्तत्वगामयान् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga; principal verse around 229–230 in searchable recensions"
+      "भावप्रकाशनिघण्टुः, पूर्वखण्ड, गुडूच्यादिवर्ग, कुमारी, श्लोक १९६–१९७ (CCRAS/e-Nighaṇṭu); अन्य खोजयोग्य पाठों में २२९–२३०। संस्करणानुसार अंकन-भेद।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
+    "samhita_references": [
+      "शार्ङ्गधरसंहिता, मध्यखण्ड, स्वरसाध्याय १.१५ — कुमारी-रस और निशाचूर्ण का विशिष्ट प्लीहा/अपची प्रयोग; सामान्य अनुपान नहीं।"
+    ],
+    "shloka_reference_status": "Bhavaprakasha text cited; numbering varies between searchable recensions; printed edition not checked.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

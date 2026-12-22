@@ -102,7 +102,7 @@
       "Prajasthapana"
     ],
     "dose": "Mula churna 3–6 g; kwatha 50–100 ml",
-    "anupana": "Milk (as in Kshirabala preparations).",
+    "anupana": "",
     "duration": "",
     "precautions": "Contains ephedrine-type alkaloids; use cautiously in hypertension, heart disease, anxiety, insomnia and glaucoma, and with stimulant or MAO-inhibitor drugs.",
     "contraindications": "Avoid concentrated extracts in uncontrolled hypertension, cardiac arrhythmia and thyrotoxicosis; avoid in Kapha-predominant Ama states."
@@ -126,9 +126,11 @@
       "बलाचतुष्टयं शीतं मधुरं बलकान्तिकृत्।\nस्निग्धं ग्राहि समीरास्रपित्तास्रक्षतनाशनम्॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga — exact verse requires edition-level verification"
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग १२५"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.७ — बल्य महाकषाय में बला"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

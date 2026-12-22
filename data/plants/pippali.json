@@ -9,18 +9,18 @@
     "family": "Piperaceae",
     "english_name": "Long Pepper",
     "hindi_name": "पीपल / पिपली",
-    "regional_names": [
-      "Magadhi",
-      "Kana",
-      "Vaidehi",
-      "Krishna"
-    ],
+    "regional_names": [],
     "synonyms": [
-      "Magadhi",
-      "Vaidehi",
-      "Kana",
-      "Krishna",
-      "Chapala"
+      "मागधी",
+      "कृष्णा",
+      "वैदेही",
+      "चपला",
+      "कणा",
+      "उपकुल्या",
+      "ऊषणा",
+      "शौण्डी",
+      "कोला",
+      "तीक्ष्णतण्डुला"
     ]
   },
   "classification": {
@@ -86,8 +86,8 @@
   },
   "therapeutics": {
     "useful_part": [
-      "dried fruit (Phala)",
-      "root (Pippalimula)"
+      "फल-गुच्छा/फल",
+      "मूल"
     ],
     "indications": [
       "Kasa",
@@ -108,7 +108,7 @@
       "Pleehahara"
     ],
     "dose": "Churna 1–3 g (fruit); Pippalimula churna 0.5–1 g",
-    "anupana": "Madhu (honey) in Kasa and Shwasa; Ksheera (milk) in Vardhamana Pippali Rasayana",
+    "anupana": "मधु (कास-श्वास के निर्दिष्ट प्रसंग में); क्षीर (वर्धमान पिप्पली रसायन के विशिष्ट क्रम में)। सामान्य अनुपान नहीं।",
     "duration": "",
     "precautions": "Prolonged or excessive use is cautioned in classics (Charaka advises against continuous use except as Rasayana); it may aggravate Pitta in high doses.",
     "contraindications": "Amlapitta, Raktapitta and other Pitta-predominant states; caution in pregnancy in medicinal doses; piperine may raise blood levels of some medicines."
@@ -132,12 +132,19 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "पिप्पली मागधी कृष्णा वैदेही चपला कणा ।\nउपकुल्योषणा शौण्डी कोला स्यात्तीक्ष्णतण्डुला ॥\nपिप्पली दीपनी वृष्या स्वादुपाका रसायनी ।\nअनुष्णा कटुका स्निग्धा वातश्लेष्महरी लघुः ॥\nपिप्पली रेचनी हन्ति श्वासकासोदरज्वरान् ।\nकुष्ठप्रमेहगुल्मार्शःप्लीहशूलाममारुतान् ॥"
+      "पिप्पली मागधी कृष्णा वैदेही चपला कणा । उपकुल्योषणा शौण्डी कोला स्यात्तीक्ष्णतण्डुला ॥४९॥",
+      "पिप्पली दीपनी वृष्या स्वादुपाका रसायनी । अनुष्णा कटुका स्निग्धा वातश्लेष्महरी लघुः ॥५०॥",
+      "पिप्पली रेचनी हन्ति श्वासकासोदरज्वरान् । कुष्ठप्रमेहगुल्मार्शःप्लीहशूलाममारुतान् ॥५१॥",
+      "आर्द्रा कफप्रदा स्निग्धा शीतला मधुरा गुरुः । पित्तप्रशमनी सा तु शुष्का पित्तप्रकोपिणी ॥५२॥",
+      "पिप्पली मधुसंयुक्ता मेदःकफविनाशिनी । श्वासकासज्वरहरा वृष्या मेध्याऽग्निवर्धिनी ॥५३॥",
+      "जीर्णज्वरोऽग्निमान्द्ये च शस्यते गुडपिप्पली । कासाजीर्णारुचिश्वासहृत्पाण्डुकृमिरोगनुत् । द्विगुणः पिप्पलीचूर्णाद् गुडोऽत्र भिषजां मतः ॥५४॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga, Pippali passage (often numbered 50–51 in searchable recensions; other editions differ)."
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, हरीतक्यादिवर्ग, पिप्पली, ४९–५४ (CCRAS/NIIMH e-Nighantu क्रम; अन्य मुद्रित संस्करण में ५३–५८)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.१७; विमानस्थान १.१६; चिकित्सास्थान १.३.३२–४०; सुश्रुतसंहिता, सूत्रस्थान ३८.२२; उत्तरतन्त्र ३९.२१६, ३९.२५४–२५५।"
+    ],
     "shloka_reference_status": "classical_text_corrected; edition/numbering explicitly qualified",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas",

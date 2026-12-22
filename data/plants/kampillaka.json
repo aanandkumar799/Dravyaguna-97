@@ -16,10 +16,23 @@
       "Raktanga"
     ],
     "synonyms": [
-      "Rechi",
-      "Ranjaka",
-      "Lohitanga",
-      "Raktanga"
+      "कम्पिल्लकः",
+      "काम्पिल्लः",
+      "कर्कशः",
+      "चन्द्रः",
+      "पटोदकः",
+      "रक्तचूर्णकः",
+      "रक्तशमनः",
+      "रक्ताङ्गः",
+      "रञ्जनकः",
+      "रञ्जकः",
+      "रेचनः",
+      "रेची",
+      "रेचकः",
+      "रोचनकः",
+      "रोचनः",
+      "व्रणशोधनः",
+      "कम्पिल्लः"
     ]
   },
   "classification": {
@@ -80,14 +93,14 @@
   },
   "therapeutics": {
     "useful_part": [
-      "glandular powder of fruit"
+      "फलस्य ग्रन्थिचूर्णम्"
     ],
     "indications": [
-      "Krimi",
-      "Kushta",
-      "Vrana",
-      "Gulma",
-      "Udararoga"
+      "कृमि",
+      "कुष्ठ",
+      "व्रण",
+      "गुल्म",
+      "उदररोग"
     ],
     "therapeutic_actions": [
       "Virechana",
@@ -95,7 +108,7 @@
       "Kushtaghna",
       "Vranashodhana"
     ],
-    "dose": "Churna 0.5–1 g (after shodhana)",
+    "dose": "चूर्ण ०.५–१ ग्राम (शोधन के बाद)",
     "anupana": "",
     "duration": "",
     "precautions": "A strong purgative; use only after shodhana and within the stated dose under supervision. Can cause griping, nausea and vomiting.",
@@ -103,22 +116,40 @@
   },
   "formulations": [
     {
-      "name": "Dhanvantara Ghrita",
-      "dosage_form": "Ghrita",
+      "name": "धन्वन्तर घृत",
+      "dosage_form": "घृत",
       "indication": "",
       "reference": ""
     },
     {
-      "name": "Mishraka Sneha",
-      "dosage_form": "Sneha",
+      "name": "मिश्रक स्नेह",
+      "dosage_form": "स्नेह",
       "indication": "",
       "reference": ""
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "काम्पिल्लः कर्कशश्चन्द्रो रक्ताङ्गो रोचनोऽपि च । काम्पिल्लः कफपित्तास्रकृमिगुल्मोदरव्रणान् । हन्ति रेची कटूष्णश्च मेहानाहविषाश्मनुत् ॥१३०॥",
+      "कम्पिल्लकोऽथ रक्ताङ्गो रेची रेचकस्तथा । रञ्जको लोहिताङ्गश्च कम्पिल्लो रक्तचूर्णकः ॥९९॥",
+      "कम्पिल्लको विरेची स्यात्कटूष्णो व्रणनाशनः । कफकासार्तिहारी च जन्तुक्रिमिहरो लघुः ॥१००॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टुः, हरीतक्यादिवर्गः, श्लोक १३० (संस्करणानुसार अंकन बदल सकता है)।",
+      "कैयदेवनिघण्टुः, ओषधिवर्गः, श्लोक ९४८–९५०।",
+      "धन्वन्तरिनिघण्टुः, चन्दनादिवर्गः, श्लोक १४५–१४६।",
+      "मदनपालनिघण्टुः, अभयादिवर्गः, श्लोक १०९–११०।",
+      "राजनिघण्टुः, सुवर्णादिवर्गः, श्लोक ९९–१००।",
+      "सोढलनिघण्टुः, चन्दनादिवर्गः, श्लोक ४५७–४५८।"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ३.१०।",
+      "चरकसंहिता, चिकित्सास्थान ५.१०५।",
+      "चरकसंहिता, चिकित्सास्थान ५.१३०।",
+      "अष्टाङ्गहृदयम्, सूत्रस्थान १५.२।",
+      "अष्टाङ्गहृदयम्, चिकित्सास्थान १४.६१।",
+      "अष्टाङ्गसङ्ग्रहः, चिकित्सास्थान १६.१९।"
+    ],
     "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -185,8 +216,8 @@
       "Gulma",
       "Udararoga"
     ],
-    "useful_part": "glandular powder of fruit",
-    "dose": "Churna 0.5–1 g (after shodhana)",
+    "useful_part": "फलस्य ग्रन्थिचूर्णम्",
+    "dose": "चूर्ण ०.५–१ ग्राम (शोधन के बाद)",
     "anupana": "",
     "key_precautions": [
       "Use authenticated material.",

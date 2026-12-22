@@ -103,7 +103,7 @@
       "Vatahara"
     ],
     "dose": "Mula churna 3–6 g; Swarasa 10–20 ml",
-    "anupana": "Ksheera (milk) or Ghrita",
+    "anupana": "सामान्य अनुपान सत्यापित नहीं। चरकसंहिता, चिकित्सास्थान १९.७८ में रक्तातिसार के विशिष्ट प्रसंग में क्षीरभुक् रोगी को शतावरीकल्क पयस् के साथ, अथवा शतावरीसिद्ध घृत दिया गया है। चरकसंहिता, चिकित्सास्थान २.३.१८ में क्षीर शतावरीघृत पकाने का द्रव है, सामान्य अनुपान नहीं।",
     "duration": "",
     "precautions": "Guru and Snigdha drug: use cautiously in Mandagni, Ama and Kapha-predominant states and in obesity. Use authenticated root; peeled, dried root is the standard drug.",
     "contraindications": "Ama with weak digestion, Kaphaja disorders with heaviness, and hormone-sensitive conditions without medical advice; known allergy to Asparagus."
@@ -142,12 +142,17 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "शतावरी बहुसुता भीरुरिन्दीवरी वरी ।\nनारायणी शतपदी शतवीर्या च पीवरी ॥\nशतावरी गुरुः शीता तिक्तास्वाद्वी रसायनी ।\nमेधाग्निपुष्टिदा स्निग्धा नेत्र्या गुल्मातिसारजित् ।\nशुक्रस्तन्यकरी बल्या वातपित्तास्रशोथजित् ॥"
+      "शतावरी बहुसुता भीरुरिन्दीवरी वरी । नारायणी शतपदी शतवीर्या च पीवरी ॥",
+      "महाशतावरी चान्या शतमूल्यर्धकण्टिका । सहस्रवीर्या हेतुश्च ऋष्यप्रोक्ता महोदरी ॥",
+      "शतावरी गुरुः शीता तिक्ता स्वाद्वी रसायनी । मेधाऽग्निपुष्टिदा स्निग्धा नेत्र्या गुल्मातिसारजित् । शुक्रस्तन्यकरी बल्या वातपित्तास्रशोथजित् ॥",
+      "महाशतावरी मेध्या हृद्या वृष्या रसायनी । शीतवीर्या निहन्त्यर्शोग्रहणीनयनामयान् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga, Shatavari passage; exact verse numbering should be taken from the selected edition before displaying a number."
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग, शतावरी/महाशतावरी, श्लोक १५७–१६० (NIIMH/e-Nighantu क्रम)। मुद्रित संस्करण का पृष्ठ/क्रमांकन स्वतंत्र रूप से नहीं जाँचा गया।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान २.३.१८ — वृष्य शतावरीघृत का विशिष्ट कल्प; चिकित्सास्थान १९.७८ — रक्तातिसार में क्षीरभुक् रोगी के लिए पयस् के साथ शतावरीकल्क अथवा शतावरीसिद्ध घृत।"
+    ],
     "shloka_reference_status": "classical_text_corrected; edition/numbering explicitly qualified",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas",
@@ -228,7 +233,7 @@
     ],
     "useful_part": "root",
     "dose": "Mula churna 3–6 g; Swarasa 10–20 ml",
-    "anupana": "Ksheera (milk) or Ghrita",
+    "anupana": "सामान्य अनुपान सत्यापित नहीं। चरकसंहिता, चिकित्सास्थान १९.७८ में रक्तातिसार के विशिष्ट प्रसंग में क्षीरभुक् रोगी को शतावरीकल्क पयस् के साथ, अथवा शतावरीसिद्ध घृत दिया गया है। चरकसंहिता, चिकित्सास्थान २.३.१८ में क्षीर शतावरीघृत पकाने का द्रव है, सामान्य अनुपान नहीं।",
     "key_precautions": [
       "Use cautiously in Mandagni and Ama",
       "Use cautiously in Kapha disorders and obesity",

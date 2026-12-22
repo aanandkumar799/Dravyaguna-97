@@ -4,7 +4,7 @@
   "identity": {
     "name": "Sairayak",
     "sanskrit_name": "सैरेयक",
-    "transliteration": "Saireyaka",
+    "transliteration": "",
     "botanical_name": "Barleria prionitis L.",
     "family": "Acanthaceae",
     "english_name": "Porcupine Flower",
@@ -17,9 +17,9 @@
       "Telugu: Mullu Gorinta"
     ],
     "synonyms": [
-      "Kurantaka",
-      "Jhinti",
-      "Saireyaka bheda"
+      "कुरण्टक",
+      "झिण्टी",
+      "सैरेयकभेद"
     ]
   },
   "classification": {
@@ -59,27 +59,27 @@
   },
   "dravya_guna": {
     "rasa": [
-      "Tikta",
-      "Madhura"
+      "तिक्त",
+      "मधुर"
     ],
     "guna": [
-      "Laghu",
-      "Snigdha"
+      "लघु",
+      "स्निग्ध"
     ],
-    "virya": "Ushna",
-    "vipaka": "Katu",
+    "virya": "उष्ण",
+    "vipaka": "कटु",
     "prabhava": [
-      "Vedanasthapana",
-      "Vatahara"
+      "वेदनास्थापन",
+      "वातहर"
     ],
     "karma": [
-      "Kushthaghna",
-      "Kandughna",
-      "Vatahara",
-      "Kaphahara",
-      "Keshya",
-      "Vishaghna",
-      "Shothahara"
+      "कुष्ठघ्न",
+      "कण्डूघ्न",
+      "वातहर",
+      "कफहर",
+      "केश्य",
+      "विषघ्न",
+      "शोथहर"
     ]
   },
   "dosha": {
@@ -92,16 +92,16 @@
       "root/whole plant"
     ],
     "indications": [
-      "Vatavyadhi",
-      "Sandhishoola",
-      "Kustha",
-      "Khalitya"
+      "वातव्याधि",
+      "सन्धिशूल",
+      "कुष्ठ",
+      "खालित्य"
     ],
     "therapeutic_actions": [
-      "Vatahara",
-      "Vedanasthapana"
+      "वातहर",
+      "वेदनास्थापन"
     ],
-    "dose": "Swarasa 10–20 ml; Mula churna 3–6 g; Kwatha 50–100 ml",
+    "dose": "स्वरस 10–20 ml; मूलचूर्ण 3–6 g; क्वाथ 50–100 ml",
     "anupana": "",
     "duration": "",
     "precautions": "Spines can cause injury during collection; use authenticated material and appropriate references.",
@@ -134,9 +134,18 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "सैरेयकः श्वेतपुष्पः सैरेयः कटसारिका । सहाचरः सहचरः स च भिन्द्यपि कथ्यते ॥\nReference: भावप्रकाश निघण्टु, पूर्वखण्ड, पुष्पवर्ग ४०.",
+      "कुरण्टकोऽत्र पीते स्याद्रक्ते कुरबकः स्मृतः । नीले बाणा द्वयोरुक्तो दासी आर्तगलश्च सः ॥\nReference: भावप्रकाश निघण्टु, पूर्वखण्ड, पुष्पवर्ग ४१.",
+      "सैरेयः कुष्ठवातास्रकफकण्डूविषापहः । तिक्तोष्णो मधुरोऽनम्लः सुस्निग्धः केशरञ्जनः ॥\nReference: भावप्रकाश निघण्टु, पूर्वखण्ड, पुष्पवर्ग ४२.",
+      "वरुणार्तगलशिग्रुमधुशिग्रुतर्कारीमेषशृङ्गीपूतीकनक्तमालमोरटाग्निमन्थसैरेयकद्वयबिम्बीवसुकवसिरचित्रकशतावरीबिल्वाजशृङ्गीदर्भा बृहतीद्वयं चेति ॥\nReference: सुश्रुतसंहिता, सूत्रस्थान ३८.८."
+    ],
+    "nighantu_references": [
+      "भावप्रकाश निघण्टु, पूर्वखण्ड, पुष्पवर्ग ४०–४२."
+    ],
+    "samhita_references": [
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.८ — वरुणादिगण में सैरेयकद्वय."
+    ],
     "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

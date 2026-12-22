@@ -118,7 +118,7 @@
       "Vatashamaka"
     ],
     "dose": "Mula churna 3–6 g (API)",
-    "anupana": "Milk or ghee (classically Ashwagandha churna with milk, ghee or lukewarm water).",
+    "anupana": "",
     "duration": "",
     "precautions": "Ushna virya; may aggravate Pitta in excess. Use with care alongside sedatives, thyroid hormone, immunosuppressants and antidiabetic drugs. Rare liver injury has been reported with concentrated extracts.",
     "contraindications": "Avoid in pregnancy, in hyperthyroidism, and in states of high Ama or severe Pitta aggravation."
@@ -150,7 +150,12 @@
     "nighantu_references": [
       "Bhavaprakasha Nighantu, Guduchyadi Varga, verses 161–162 in the searchable recension; edition numbering may vary."
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.९ (२) — बृंहणीय महाकषाय।",
+      "चरकसंहिता, सूत्रस्थान ४.१० (७) — बल्य महाकषाय।",
+      "चरकसंहिता, चिकित्सास्थान २/१.३३–३७ — वाजीकरण घृत का विशिष्ट प्रयोग।",
+      "सुश्रुतसंहिता, उत्तरस्थान ४१.४१–४३ — शोष-चिकित्सा का विशिष्ट प्रसंग।"
+    ],
     "shloka_reference_status": "classical_text_corrected; edition/numbering explicitly qualified",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas",
@@ -229,7 +234,7 @@
     ],
     "useful_part": "root",
     "dose": "Mula churna 3–6 g",
-    "anupana": "Milk or ghee (classically Ashwagandha churna with milk, ghee or lukewarm water).",
+    "anupana": "",
     "key_precautions": [
       "Avoid in pregnancy and hyperthyroidism",
       "Caution with sedative, thyroid and antidiabetic drugs",

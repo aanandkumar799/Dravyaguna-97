@@ -16,9 +16,9 @@
       "Laghu Patha"
     ],
     "synonyms": [
-      "Ambashtha",
-      "Prachina",
-      "Vriddhakarna"
+      "अम्बष्ठा",
+      "प्राचीना",
+      "वृद्धिकर्णिका"
     ]
   },
   "classification": {
@@ -127,9 +127,22 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "त्रिफलारग्वधं पाठां सप्तपर्णं सवत्सकम्। मुस्तं समदनं निम्बं जलेनोत्क्वथितं पिबेत् ॥१०॥\nReference: Caraka Saṃhitā, Sūtrasthāna 23.10.",
+      "पाठाम्बष्ठाम्बष्ठिका स्यात् प्राचीना पापचेलिका । पाठिका स्थापनी चैव श्रेयसी वृद्धिकर्णिका ॥\nReference: Rāja-nighaṇṭu 5.119.",
+      "पाठा तिक्ता गुरूष्णा च वातपित्तज्वरापहा । भग्नसन्धानकृत् पित्तदाहातीसारशूलहृत् ॥\nReference: Rāja-nighaṇṭu 5.121.",
+      "अम्बष्ठा शाल्मलीश्लेषं समङ्गां वत्सकत्वचम् । बाह्लीकातिविषे बिल्वं मुस्तं लोध्रं सगैरिकम् ॥९१॥ कट्वङ्गं मरिचं शुण्ठीं मृद्वीकां रक्तचन्दनम् । कट्फलं वत्सकानन्ताधातकीमधुकार्जुनम् ॥९२॥ पुष्येणोद्धृत्य तुल्यानि सूक्ष्मचूर्णानि कारयेत् । तानि क्षौद्रेण संयोज्य पिबेत्तण्डुलवारिणा ॥९३॥\nReference: Caraka Saṃhitā, Cikitsāsthāna 30.91–93."
+    ],
+    "nighantu_references": [
+      "Rāja-nighaṇṭu 5.119–5.121: names and property/action verse."
+    ],
+    "samhita_references": [
+      "Caraka Saṃhitā, Sūtrasthāna 4.9: अम्बष्ठकी in the सन्धानीय group.",
+      "Caraka Saṃhitā, Sūtrasthāna 4.12: पाठा in the स्तन्यशोधन group.",
+      "Caraka Saṃhitā, Sūtrasthāna 4.39: पाठा in the ज्वरहर group.",
+      "Caraka Saṃhitā, Sūtrasthāna 23.10: पाठा named in a water-boiled decoction formula.",
+      "Caraka Saṃhitā, Cikitsāsthāna 30.91–96: अम्बष्ठा named in the Puṣyānuga powder formula; verse 93 specifies honey and rice-water for that formula."
+    ],
     "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

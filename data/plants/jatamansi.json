@@ -16,11 +16,11 @@
       "Naladi"
     ],
     "synonyms": [
-      "Mansi (मांसी)",
-      "Tapasvini (तपस्विनी)",
-      "Jatila (जटिला)",
-      "Nalada (नलदा)",
-      "Bhutajata (भूतजटा)"
+      "जटामांसी",
+      "भूतजटा",
+      "जटिला",
+      "तपस्विनी",
+      "मांसी"
     ]
   },
   "classification": {
@@ -144,13 +144,19 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "मांसी तिक्ता कषाया च स्वाद्वी शीता च दाहहृत्।\nमेध्या कान्तिबलायुष्या कफपित्तविषापहा॥"
+      "जटामांसी भूतजटा जटिला च तपस्विनी ।\nमांसी तिक्ता कषाया च मेध्या कान्तिबलप्रदा ।\nस्वाद्वी हिमा त्रिदोषास्रदाहवीसर्पकुष्ठनुत् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Karpuradi Varga, Verse 88-89"
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, कर्पूरादि-वर्ग, जटामांसी — उपलब्ध डिजिटल पाठ: वन्दे मातरम् लाइब्रेरी ८९; e-Nighaṇṭu/NIIMH-आधारित पाठ ७५; मुद्रित संस्करण-पृष्ठ नहीं जाँचा।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "A. Directly verified classical reference",
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४/११ — कण्डूघ्न समूह में नलद; टिप्पणी मांसी से जोड़ती है।",
+      "चरकसंहिता, सूत्रस्थान ४/९(४८) — संज्ञास्थापन महाकषाय में जटिला।",
+      "चरकसंहिता, सूत्रस्थान ५/२१ — धूम-वर्ति सामग्री में मांसी; सामान्य अनुपान नहीं।",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८/१२ — एलादि-समूह में मांसी।",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८/२० — अञ्जनादि-समूह में नलद।"
+    ],
+    "shloka_reference_status": "Digital text cited; verse numbering differs by source (89/75); printed edition/page not checked.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ],

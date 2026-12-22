@@ -103,7 +103,7 @@
       "Kushtaghna"
     ],
     "dose": "Churna 3–6 g; kwatha 20–30 g drug; sattva 1–2 g",
-    "anupana": "Ghee in Vata, sugar in Pitta, honey in Kapha, castor oil in Vatarakta and shunthi in Amavata (classical anupana of Guduchi).",
+    "anupana": "विशिष्ट अनुपान (धन्वन्तरिनिघण्टु, गुडूच्यादिवर्ग १.९): वात—घृत; विबन्ध—गुड़; पित्त—सीता/शर्करा; कफ—मधु; तीव्र वातास्र/वातरक्त—रुबुतैल (स्रोत में एरण्डतैल)। अंतिम पाद में पाठभेद है; इसे निश्चित सामान्य आमवात-अनुपान न मानें।",
     "duration": "",
     "precautions": "May lower blood glucose; monitor with antidiabetic drugs. Use with care with immunosuppressants and in autoimmune disease. Use authenticated Tinospora cordifolia stem.",
     "contraindications": "Avoid in pregnancy and lactation without advice; avoid in severe constipation."
@@ -136,12 +136,14 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "गुडूची कटुका तिक्ता स्वादुपाका रसायनी ।\nसंग्राहिणी कषायोष्णा लघ्वी बल्याऽग्निदीपनी ।\nदोषत्रयामतृड्दाहमेहकासांश्च पाण्डुताम् ॥\nकामलाकुष्ठवातास्रज्वरकृमिवमीन् हरेत् ॥"
+      "अथ लङ्केश्वरो मानी रावणो राक्षसाधिपः ।\nरामपत्नीं बलात्सीतां जहार मदनातुरः ॥१॥\n\nततस्तं बलवान् रामो रिपुं जायापहारिणम् ।\nवृतो वानरसैन्येन जघान रणमूर्धनि ॥२॥\n\nहते तस्मिन्सुरारातौ रावणे बलगर्विते ।\nदेवराजः सहस्राक्षः परितुष्टश्च राघवे ॥३॥\n\nतत्र ये वानराः केचिद्राक्षसैर्निहता रणे ।\nतानिन्द्रो जीवयामास संसिच्यामृतवृष्टिभिः ॥४॥\n\nततो येषु प्रदेशेषु कपिगात्रात्परिच्युताः ।\nपीयूषबिन्दवः पेतुस्तेभ्यो जाता गुडूचिका ॥५॥\n\nगुडूची मधुपर्णी स्यादमृताऽमृतवल्लरी ।\nछिन्ना छिन्नरुहा छिन्नोद्भवा वत्सादनीति च ॥६॥\n\nचक्रलक्षणिका धीरा विशल्या च रसायनी ॥\nचन्द्रहासा वयस्था च मण्डली देवनिर्मिता ॥७॥\n\nगुडूची कटुका तिक्ता स्वादुपाका रसायनी ।\nसंग्राहिणी कषायोष्णा लघ्वी बल्याऽग्निदीपनी ।\nदोषत्रयामतृड्दाहमेहकासांश्च पाण्डुताम् ॥८॥\n\nकामलाकुष्ठवातास्रज्वरकृमिवमीन्हरेत् ।\nप्रमेहश्वासकासार्शःकृच्छ्रहृद्रोगवातनुत् ॥९॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga, verses 8–9 in the searchable recension; edition numbering may vary."
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, गुडूच्यादिवर्ग, गुडूची-प्रवेश, श्लोक १–९ (CCRAS/NIIMH e-Nighantu क्रम; एक अन्य खोजयोग्य पाठ समापन को ८–१० में बाँटता है)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान २५.४० — अमृता (गुडूची), अग्र्यसंग्रह में सङ्ग्राहिक, वातहर, दीपनीय तथा श्लेष्म-शोणित-विबन्ध-प्रशमनी द्रव्यों में श्रेष्ठ।"
+    ],
     "shloka_reference_status": "classical_text_corrected; edition/numbering explicitly qualified",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas",

@@ -131,12 +131,16 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "पुनर्नवा श्वेतमूला शोथघ्नी दीर्घपत्रिका ।\nकटुकषायानुरसा पाण्डुघ्नी दीपनी परा ।\nशोफानिलगरश्लेष्महरी व्रण्योदरप्रणुत् ॥"
+      "पुनर्नवा श्वेतमूला शोथघ्नी दीर्घपत्रिका ।\nकटु कषायानुरसा पाण्डुघ्नी दीपनी परा ।\nशोफानिलगरश्लेष्महरी व्रण्योदरप्रणुत् ॥",
+      "पुनर्नवाऽपरा रक्ता रक्तपुष्पा शिलाटिका ।\nशोथघ्नी क्षुद्रवर्षाभूर्वर्षकेतुः कठिल्लकः ॥",
+      "पुनर्नवाऽरुणा तिक्ता कटुपाका हिमा लघुः ।\nवातला ग्राहिणी श्लेष्मपित्तरक्तविनाशिनी ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga, Punarnava passage, searchable as verse 198 in the e-Nighantu/online recension; edition numbering varies. The text describes Shveta Punarnava synonyms and properties/actions. Exact printed-edition numbering should be checked against the user’s chosen edition."
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग, पुनर्नवा प्रसंग: CCRAS/Age Ayurveda में १९८–२००; MIU डिजिटल पाठ में २३१–२३३; पाठभेद और संस्करण-संख्या अलग। मुद्रित संस्करण से मिलान शेष।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान २/१२; ४/९ (२२, २६, ३६, ५०); २७/९६; चिकित्सास्थान १२/२२–२५, १२/३४–३८, १६/९३–९६। सुश्रुतसंहिता, सूत्रस्थान ४६/२५५; चिकित्सास्थान २३/१२।"
+    ],
     "shloka_reference_status": "verified_reference_text_corrected",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

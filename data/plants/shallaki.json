@@ -4,7 +4,7 @@
   "identity": {
     "name": "Shallaki",
     "sanskrit_name": "शल्लकी",
-    "transliteration": "Shallaki",
+    "transliteration": "",
     "botanical_name": "Boswellia serrata Roxb. ex Colebr.",
     "family": "Burseraceae",
     "english_name": "Indian Olibanum",
@@ -15,10 +15,10 @@
       "Telugu: Anduga"
     ],
     "synonyms": [
-      "Gajabhakshya",
-      "Suvaha",
-      "Surabhi",
-      "Kunduru"
+      "गजभक्षा",
+      "सुवहा",
+      "सुरभि",
+      "कुन्दुरुकी"
     ]
   },
   "classification": {
@@ -57,44 +57,44 @@
   },
   "dravya_guna": {
     "rasa": [
-      "Kashaya",
-      "Tikta"
+      "कषाय",
+      "तिक्त"
     ],
     "guna": [
-      "Laghu",
-      "Ruksha"
+      "लघु",
+      "रूक्ष"
     ],
-    "virya": "Sheeta",
-    "vipaka": "Katu",
+    "virya": "शीत",
+    "vipaka": "कटु",
     "prabhava": [],
     "karma": [
-      "Shothahara",
-      "Grahi",
-      "Vedanasthapana"
+      "शोथहर",
+      "ग्राही",
+      "वेदनास्थापन"
     ]
   },
   "dosha": {
-    "vata": "aggravated",
-    "pitta": "pacified",
-    "kapha": "pacified"
+    "vata": "वृद्धि",
+    "pitta": "शमन",
+    "kapha": "शमन"
   },
   "therapeutics": {
     "useful_part": [
       "oleo-gum-resin"
     ],
     "indications": [
-      "Sandhivata",
-      "Amavata",
-      "Vrana",
-      "Atisara",
-      "Raktapitta"
+      "सन्धिवात",
+      "आमवात",
+      "व्रण",
+      "अतिसार",
+      "रक्तपित्त"
     ],
     "therapeutic_actions": [
       "Traditional anti-inflammatory context",
-      "Grahi",
+      "ग्राही",
       "Wound-supportive traditional use"
     ],
-    "dose": "Niryasa churna 1–3 g; Twak kwatha 50–100 ml",
+    "dose": "निर्यासचूर्ण 1–3 g; त्वक्-क्वाथ 50–100 ml",
     "anupana": "",
     "duration": "",
     "precautions": "Authenticate resin and distinguish crude resin from standardized extracts.",
@@ -102,34 +102,42 @@
   },
   "formulations": [
     {
-      "name": "Karpuradyarka",
-      "dosage_form": "Arka",
-      "indication": "",
+      "name": "कर्पूराद्यर्क",
+      "dosage_form": "अर्क",
       "reference": "API Part I, Kunduru (Boswellia serrata exudate) monograph"
     },
     {
-      "name": "Jirakadi Modaka",
-      "dosage_form": "Modaka",
-      "indication": "",
+      "name": "जीरकादि मोदक",
+      "dosage_form": "मोदक",
       "reference": "API Part I, Kunduru (Boswellia serrata exudate) monograph"
     },
     {
-      "name": "Bala Taila",
-      "dosage_form": "Taila",
-      "indication": "",
+      "name": "बलातैल",
+      "dosage_form": "तैल",
       "reference": "API Part I, Kunduru (Boswellia serrata exudate) monograph"
     },
     {
-      "name": "Bala Guduchyadi Taila",
-      "dosage_form": "Taila",
-      "indication": "",
+      "name": "बलगुडूच्यादि तैल",
+      "dosage_form": "तैल",
       "reference": "API Part I, Kunduru (Boswellia serrata exudate) monograph"
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "शल्लकी गजभक्ष्या च सुवहा सुरभी रसा । महेरुणा कुन्दुरुकी वल्लकी च बहुस्रवा ॥१९॥ शल्लकी तुवरा शीता पित्तश्लेष्मातिसारजित् । रक्तपित्तव्रणहरी पुष्टिकृत्समुदीरिता ॥२०॥\nReference: भावप्रकाश निघण्टु, वटादिवर्ग १९–२०; CCRAS Dravya, ID 71.",
+      "अथ क्षौमपिचुच्छन्नं सुस्यूतं प्रतिसारयेत् । प्रियङ्ग्वञ्जनयष्ट्याह्वरोध्रचूर्णैः समन्ततः ॥ शल्लकीफलचूर्णैर्वा क्षौमध्यामेन वा पुनः । ततो व्रणं यथायोगं बद्ध्वाचारिकमादिशेत् ॥\nReference: सुश्रुतसंहिता, सूत्रस्थान २५.२७ab–२८ab; CCRAS Dravya, ID 71."
+    ],
+    "nighantu_references": [
+      "कैयदेवनिघण्टु, ओषधिवर्ग ८६१–८६४",
+      "धन्वन्तरिनिघण्टु, चन्दनादिवर्ग १४२–१४४",
+      "भावप्रकाश निघण्टु, वटादिवर्ग १९–२०",
+      "मदनपालनिघण्टु, वटादिवर्ग ४७",
+      "सोढलनिघण्टु, चन्दनादिवर्ग ४५५–४५६",
+      "राजनिघण्टु, शाल्मल्यादिवर्ग ११८–११९ (कुन्दुरु-सन्दर्भ)"
+    ],
+    "samhita_references": [
+      "सुश्रुतसंहिता, सूत्रस्थान २५.२७ab–२८ab — शल्लकीफलचूर्ण का बाह्य व्रण-प्रयोग"
+    ],
     "shloka_reference_status": "exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -195,7 +203,7 @@
       "Vrana"
     ],
     "useful_part": "oleo-gum-resin",
-    "dose": "Niryasa churna 1–3 g; Twak kwatha 50–100 ml",
+    "dose": "निर्यासचूर्ण 1–3 g; त्वक्-क्वाथ 50–100 ml",
     "anupana": "",
     "key_precautions": [
       "Use authenticated resin",

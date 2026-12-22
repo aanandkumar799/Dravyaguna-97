@@ -20,10 +20,15 @@
       "Malayalam: Chemparathi"
     ],
     "synonyms": [
-      "Odrapushpa",
-      "Raktapushpi",
-      "Java",
-      "Aruna"
+      "ओड्रपुष्प",
+      "रक्तपुष्पी",
+      "जवा",
+      "अरुणा",
+      "त्रिसन्ध्या",
+      "सिता",
+      "अर्कप्रिया",
+      "प्रातिका",
+      "हरिवल्लभा"
     ]
   },
   "classification": {
@@ -97,16 +102,30 @@
       "Hridya",
       "Grahi"
     ],
-    "dose": "",
+    "dose": "पुष्पचूर्ण ५–१० ग्राम",
     "anupana": "",
     "duration": "",
     "precautions": "Authenticate the red single-flowered form traditionally used; ornamental hybrids vary in composition.",
     "contraindications": "Avoid in pregnancy and in those trying to conceive; flowers are traditionally reported to have antifertility and emmenagogue effects."
   },
-  "formulations": [],
+  "formulations": [
+    {
+      "name": "पत्राङ्गासव",
+      "dosage_form": "",
+      "indication": "",
+      "reference": "Ayurvedic Pharmacopoeia of Bangladesh, Part I, Vol. IV, Joba, p. 56"
+    }
+  ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
+    "shlokas": [
+      "ओंड्रपुष्पं जपा चाथ त्रिसन्ध्या सारुणा सिता ।\nजपा संग्राहिणी केश्या त्रिसन्ध्या कफवातजित् ॥",
+      "जपाख्या ओड्रकाख्या च रक्तपुष्पी जवा च सा ।\nअर्कप्रिया रक्तपुष्पी प्रातिका हरिवल्लभा ॥",
+      "जपा तु कटुरुष्णा स्यादिन्द्रलुप्तकनाशकृत् ।\nविच्छर्दिजन्तुजननी सूर्याराधनसाधनी ॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टु, पुष्पवर्ग, जपा, श्लोक ४७ (डिजिटल पाठ; मुद्रित संस्करण की संख्या सत्यापित नहीं)",
+      "राजनिघण्टु, करवीरादिवर्ग, जपा, श्लोक १०.१२१–१२२ (GRETIL पाठ कलकत्ता १९३३ संस्करण पर आधारित; १०.१२१ में पाठान्तर है)"
+    ],
     "samhita_references": [],
     "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
     "reference_hubs": [

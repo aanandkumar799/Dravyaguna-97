@@ -23,10 +23,10 @@
       "Urdu: Babchi"
     ],
     "synonyms": [
-      "Avalguja",
-      "Somaraji",
-      "Somavalli",
-      "Kushtaghni"
+      "अवल्गुजा",
+      "सोमराजी",
+      "सोमवल्ली",
+      "कुष्ठहन्त्री"
     ]
   },
   "classification": {
@@ -135,17 +135,26 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
+    "shlokas": [
+      "वाकुची सोमराजी च सोमवल्ली सुवल्लिका । सिता सितावरी चन्द्रलेखा चान्द्री च सुप्रभा ॥",
+      "कुष्ठहन्त्री च काम्बोजी प्रतिगन्धा च वल्गुजा । स्मृता चन्द्राभिधा राजी काल्माषी च तथैन्दवी ॥",
+      "कुष्ठदोषापहा चैव कान्तिदा वल्गुजा तथा । चन्द्राभिधा प्रभायुक्ता विंशतिः स्यात् तु नामतः ॥",
+      "वाकुची कटुतिक्तोष्णा क्रिमिकुष्ठकफापहा । त्वग्दोषविषकण्डूतिखर्जुप्रशमनी च सा ॥",
+      "मृद्वीकासारिवालजपिप्पलीमधुनागरैः । पिपासाघ्नी, विषघ्नी च सोमराजीविपाचिता ॥",
+      "मूलकबीजावल्गुजलेपः पिष्टो गवां मूत्रे ॥"
+    ],
+    "nighantu_references": [
+      "राजनिघण्टु, शताह्वादिवर्ग 6.62–6.65"
+    ],
     "samhita_references": [
       {
-        "source": "Charaka Saṃhitā",
+        "source": "चरकसंहिता",
         "references": [
-          "Sūtra Sthāna 2/24",
-          "Vimāna Sthāna 8/143",
-          "Cikitsā Sthāna 7/170–171"
+          "सूत्रस्थान 2/24",
+          "विमानस्थान 8/143",
+          "चिकित्सास्थान 7/168–171"
         ],
-        "note": "References are recorded from the Charak Samhita Research, Training and Skill Development Centre herb database; exact verse text/edition should be checked before quotation."
+        "note": "सूत्रस्थान 2/24 विशिष्ट यवागू-योग है; विमानस्थान 8/143 तिक्त-वर्ग और बस्ति-माध्यम का संदर्भ है; चिकित्सास्थान 7/168–171 में अवल्गुज-बीज का बाह्य लेप है। ये सामान्य अनुपान नहीं बताते।"
       }
     ],
     "shloka_reference_status": "Reference locations identified; exact verse/edition requires text-level verification",

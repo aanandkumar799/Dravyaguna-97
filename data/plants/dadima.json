@@ -16,10 +16,13 @@
       "Dantabeeja"
     ],
     "synonyms": [
-      "Kuchaphala",
-      "Shukavallabha",
-      "Raktabija",
-      "Dantabeeja"
+      "दाडिम",
+      "करक",
+      "दन्तबीज",
+      "लोहितपुष्पक",
+      "कुचफल",
+      "शुकवल्लभ",
+      "रक्तबीज"
     ]
   },
   "classification": {
@@ -117,10 +120,25 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shlokas": [
+      "दाडिमः करको दन्तबीजो लोहितपुष्पकः । तत्फलं त्रिविधं स्वादु स्वाद्वम्लं केवलाम्लकम् । तत्तु स्वादु त्रिदोषघ्नं तृड्दाहज्वरनाशनम् ॥८४॥",
+      "हृत्कण्ठमुखगन्धघ्नं तर्पणं शुक्रलं लघु । कषायानुरसं ग्राहि स्निग्धं मेधाबलावहम् ॥८५॥",
+      "स्वाद्वम्लं दीपनं रुच्यं किञ्चित्पित्तकरं लघु । अम्लन्तु पित्तजनकमम्लं वातकफापहम् ॥८६॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टुः, आम्रादिफलवर्गः, श्लोकाः 84–86; edition numbering may vary",
+      "राजनिघण्टुः, आम्रादिवर्गः, श्लोकौ 73–74"
+    ],
+    "samhita_references": [
+      "परूषकादिगण, छर्दिनिग्रहणमहाकषाय और हृद्यमहाकषाय संदर्भ",
+      "अष्टाङ्गहृदयम्, चिकित्सास्थान 9/112–113 — अतिसार, दाडिमाष्टकचूर्ण; 9/19 — अतिसार diet context",
+      "चरकसंहिता, चिकित्सास्थान 14/185, 14/198 — रक्तार्शः",
+      "चरकसंहिता, चिकित्सास्थान 16/45–46 — पाण्डु, दाडिमाद्य घृत",
+      "चरकसंहिता, चिकित्सास्थान 21/108–109 — विसर्प",
+      "चरकसंहिता, चिकित्सास्थान 24/129 — मदात्यय",
+      "अष्टाङ्गसङ्ग्रहः, उत्तरस्थान 37/24 — व्यङ्ग"
+    ],
+    "shloka_reference_status": "Dossier cites digital Bhavaprakasha; edition numbering may vary.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

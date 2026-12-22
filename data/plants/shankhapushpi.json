@@ -15,9 +15,9 @@
       "Gujarati: Shankhavali"
     ],
     "synonyms": [
-      "Medhya",
-      "Kshirapushpi",
-      "Mangalyakusuma"
+      "मेध्या",
+      "माङ्गल्यकुसुमा",
+      "शङ्खाह्वा"
     ]
   },
   "classification": {
@@ -99,7 +99,7 @@
       "Calming traditional context"
     ],
     "dose": "Churna 3–6 g; Swarasa 10–20 ml",
-    "anupana": "Ksheera (milk)",
+    "anupana": "",
     "duration": "",
     "precautions": "Botanical identity is important because several plants are marketed under Shankhapushpi.",
     "contraindications": "Hypotension and concurrent sedative or antiepileptic medicines without medical advice."
@@ -131,9 +131,17 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "शङ्खपुष्पी तु शङ्खाह्वा माङ्गल्यकुसुमापि च । शङ्खपुष्पी सरा मेध्या वृष्या मानसरोगहृत् । रसायनी कषायोष्णा स्मृतिकान्तिबलाग्निदा । दोषापस्मारभूताश्रीकुष्ठकृमिविषप्रणुत् ॥",
+      "मण्डूकपर्ण्याः स्वरसः प्रयोज्यः क्षीरेण यष्टीमधुकस्य चूर्णम् । रसो गुडूच्यास्तु समूलपुष्प्याः कल्कः प्रयोज्यः खलु शङ्खपुष्प्याः ॥",
+      "आयुःप्रदान्यामयनाशनानि बलाग्निवर्णस्वरवर्धनानि । मेध्यानि चैतानि रसायनानि मेध्या विशेषेण च शङ्खपुष्पी ॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाश निघण्टु, पूर्वखण्ड, मिश्रप्रकरण, गुडूच्यादिवर्ग, श्लोक 228 (जाँचे गए ऑनलाइन पाठ का क्रम)"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान 1.3.30–31"
+    ],
     "shloka_reference_status": "exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -201,7 +209,7 @@
     ],
     "useful_part": "whole plant",
     "dose": "Churna 3–6 g; Swarasa 10–20 ml",
-    "anupana": "Ksheera (milk)",
+    "anupana": "",
     "key_precautions": [
       "Confirm botanical identity",
       "Do not extrapolate experimental evidence to clinical efficacy"

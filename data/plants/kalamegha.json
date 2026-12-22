@@ -18,8 +18,22 @@
       "Gujarati: Kariyatu"
     ],
     "synonyms": [
-      "Yavatiktaka",
-      "Kiratatikta"
+      "कालमेघः",
+      "यवतिक्तकः",
+      "किराततिक्तः",
+      "भूनिम्बः",
+      "रामसेनः",
+      "किरातकः",
+      "कत्तृणम्",
+      "हैमः",
+      "कैरातकः",
+      "नार्यतिक्तः",
+      "काण्डतिक्तः",
+      "नाडीतिक्तः",
+      "अर्धतिक्तकः",
+      "कैरातः",
+      "रामसेनकः",
+      "कैराततिक्तकः"
     ]
   },
   "classification": {
@@ -105,10 +119,19 @@
   },
   "formulations": [],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
+    "shlokas": [
+      "किराततिक्तो भूनिम्बो रामसेनः किरातकः । अन्यस्तु कत्तृणं हैमस्तिक्तः कैरातकः स्मृतः ॥८८९॥",
+      "नार्यतिक्तः काण्डतिक्तो नाडीतिक्तोऽर्धतिक्तकः । भूनिम्बः शीतलो रूक्षो रसे तिक्तो लघुः सरः ॥८९०॥",
+      "वातलः कफपित्तास्रकुष्ठमेहापहो हरेत् । श्वासकासतृषादाहारुचिशोफज्वरकृमीन् ॥८९१॥",
+      "भूनिम्बो नार्यतिक्तः स्यात् कैरातो रामसेनकः । कैराततिक्तको हैमः काण्डतिक्तः किरातकः ॥१५॥",
+      "भूनिम्बो वातलस्तिक्तः कफपित्तज्वरापहः । व्रणसंरोपणः पथ्यः कुष्ठकण्डूतिशोफनुत् ॥१६॥"
+    ],
+    "nighantu_references": [
+      "कैयदेवनिघण्टुः, ओषधिवर्गः, श्लोक ८८९–८९१ (संस्करणानुसार अंकन बदल सकता है)।",
+      "राजनिघण्टुः, प्रभद्रादिवर्गः, श्लोक १५–१६।"
+    ],
     "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shloka_reference_status": "Kayadeva and Raja Nighantu passages cited; edition numbering may vary.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

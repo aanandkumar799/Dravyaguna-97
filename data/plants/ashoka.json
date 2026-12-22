@@ -111,7 +111,7 @@
       "Vishaghna"
     ],
     "dose": "Twak 20–30 g of the drug for kwatha (API)",
-    "anupana": "Milk (as Ashoka kshirapaka).",
+    "anupana": "",
     "duration": "",
     "precautions": "Strongly astringent and may cause constipation. Heavy or irregular uterine bleeding should be diagnosed before treatment.",
     "contraindications": "Avoid in pregnancy except under specialist advice; avoid in Vibandha. Market bark is often substituted with Polyalthia longifolia, so authenticated material is essential."
@@ -132,12 +132,15 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "अशोकः शीतलस्तिक्तो ग्राही वर्ण्यः कषायकः ।\nदोषापचीतृषादाहकृमिशोषविषापहः ॥"
+      "अशोकः शीतलस्तिक्तो ग्राही वर्ण्यः कषायकः ।\nदोषापचीतृषादाहकृमिशोषविषास्रजित् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Vatadi Varga, verses 47–48"
+      "भावप्रकाशनिघण्टु, पुष्पवर्ग, अशोक, श्लोक ४७–४८ (MIU डिजिटल पाठ); ३७–३८ (CCRAS; संस्करणानुसार अंकन-भेद)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.१४–१५ — अशोक लोध्रादिगण में; श्लोक १५ गण-कर्म बताता है।",
+      "सुश्रुतसंहिता, चिकित्सास्थान ४.२७ — अशोक-क्षीरपाक की प्रक्रिया-संबंधी चर्चा; इसे अशोकघृत का स्वतंत्र सूत्र न मानें।"
+    ],
     "shloka_reference_status": "reference verified; searchable text supports the core verse, but edition-level transcription should be checked",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -215,7 +218,7 @@
     ],
     "useful_part": "bark",
     "dose": "Twak 20–30 g of the drug for kwatha (API)",
-    "anupana": "Milk (as Ashoka kshirapaka).",
+    "anupana": "",
     "key_precautions": [
       "Diagnose cause of abnormal uterine bleeding first",
       "May cause constipation",

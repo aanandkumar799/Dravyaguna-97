@@ -16,8 +16,12 @@
       "Tamil: Abini"
     ],
     "synonyms": [
-      "Aphena",
-      "Nidrakara"
+      "अहिफेनः",
+      "अफेनः",
+      "आफूकः",
+      "अहिफेनकः",
+      "निफेनः",
+      "निद्राकरः"
     ]
   },
   "classification": {
@@ -114,9 +118,16 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "उक्तं खसफलक्षीरमाफूकमहिफेनकम् ।\nआफूकं शोषणं ग्राहि श्लेष्मघ्नं वातपित्तलम् ।\nतथा खसफलोद्भूतवल्कलप्रायमित्यपि ॥२०८॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टुः, हरीतक्यादिवर्गः, श्लोक २०८; संस्करणानुसार अंकन-भेद।",
+      "राजनिघण्टुः, ५.२३४–५.२३७"
+    ],
+    "samhita_references": [
+      "शार्ङ्गधरसंहिता, पूर्वखण्ड ४.१९–२०, व्यवायिलक्षणम् — “फेनं चाहिसमुद्भवम्”।"
+    ],
     "shloka_reference_status": "Exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

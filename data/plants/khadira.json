@@ -16,10 +16,14 @@
       "Balapatra"
     ],
     "synonyms": [
-      "Raktasara",
-      "Dantadhavana",
-      "Gayatri",
-      "Balapatra"
+      "खदिरः",
+      "रक्तसारः",
+      "गायत्री",
+      "दन्तधावनः",
+      "कण्टकी",
+      "बालपत्रः",
+      "बहुशल्यः",
+      "यज्ञियः"
     ]
   },
   "classification": {
@@ -123,10 +127,22 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shlokas": [
+      "खदिरो रक्तसारश्च गायत्री दन्तधावनः । कण्टकी बालपत्रश्च बहुशल्यश्च यज्ञियः । खदिरः शीतलो दन्त्यः कण्डूकासारुचिप्रणुत् । तिक्तः कषायो मेदोघ्नः कृमिमेहज्वरव्रणान् । श्वित्रशोथामपित्तास्रपाण्डुकुष्ठकफान् हरेत् ॥२७॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टुः, वटादिवर्गः, श्लोक २७ (संस्करणानुसार अंकन बदल सकता है)।",
+      "राजनिघण्टुः, श्लोक ८.२१–८.२३।"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान ७.१६६ — खदिरपान/क्वाथ और कुष्ठ-श्वित्र प्रसंग।",
+      "सुश्रुतसंहिता, चिकित्सास्थान ९.७० — कुष्ठ-चिकित्सा में खदिर-प्रयोग।",
+      "सुश्रुतसंहिता, चिकित्सास्थान २४.६ — कषायवृक्षों में दन्तधावन हेतु खदिर।",
+      "अष्टाङ्गहृदयम्, उत्तरस्थान २२.९६ — खदिरवटी, दन्तदाढ्य।",
+      "अष्टाङ्गहृदयम्, उत्तरस्थान ४०.५० — कुष्ठ में खदिरसार।",
+      "अष्टाङ्गसङ्ग्रहः, सूत्रस्थान १६.११–१२ — आसनादिगण में खदिर।"
+    ],
+    "shloka_reference_status": "Text and references cited; printed edition numbering not independently checked.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

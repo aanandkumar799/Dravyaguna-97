@@ -16,11 +16,7 @@
       "Ajata"
     ],
     "synonyms": [
-      "Tamalaki",
-      "Bahupatra",
-      "Ajata",
-      "Bahuphala",
-      "Bhudhatri"
+      "तामलकी"
     ]
   },
   "classification": {
@@ -127,10 +123,13 @@
       "भूम्यामलकिका तिक्ता कषाया मधुरा हिमा ।\nपिपासाकासपित्तास्रकफकण्डूक्षतापहा ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga"
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग — e-Nighantu क्रमांक २३४–२३५; एक बाद की समीक्षा मुद्रित पुनर्मुद्रण के लिए २७७–२७८ (पृ. ४४५) देती है; पाठ/क्रमांक में असंगति, निर्णय लंबित।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४ — कासहर महाकषाय, समूह ३६: तामलकी का समूह-सन्दर्भ; इससे आधुनिक *Phyllanthus amarus* पहचान सिद्ध नहीं होती।",
+      "चरकसंहिता, सूत्रस्थान ४ — श्वासहर महाकषाय, समूह ३७: तामलकी का समूह-सन्दर्भ; इससे आधुनिक *Phyllanthus amarus* पहचान सिद्ध नहीं होती।"
+    ],
+    "shloka_reference_status": "वर्तमान परियोजना-पाठ रखा; मुद्रित भवप्रकाश पाठ, पद्य और क्रमांक में स्रोत-असंगति बनी हुई है; तामलकी की आधुनिक Phyllanthus species पहचान भी निर्णीत नहीं।",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

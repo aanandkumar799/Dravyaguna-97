@@ -105,7 +105,7 @@
       "Swarya"
     ],
     "dose": "Phala churna 3–6 g",
-    "anupana": "Madhu (honey) in Kasa and Swarabheda",
+    "anupana": "",
     "duration": "",
     "precautions": "Ruksha and Kashaya drug: use cautiously in Vata-predominant constipation and dryness, and in debility. The seed kernel (majja) is Madakari; use only the pericarp unless a formulation specifies otherwise.",
     "contraindications": "Pregnancy in high doses, severe debility and emaciation, and Vataja disorders with marked dryness unless combined with Snigdha drugs."
@@ -132,12 +132,19 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "बिभीतकस्त्रिलिङ्गः स्यादक्षः कर्षफलस्तु सः ।\nकलिद्रुमो भूतवासस्तथा कलियुगालयः ॥\nबिभीतकं स्वादुपाकं कषायं कफपित्तनुत् ।\nउष्णवीर्यं हिमस्पर्शं भेदनं कासनाशनम् ।\nरूक्षं नेत्रहितं केश्यं कृमिवैस्वर्यनाशनम् ॥"
+      "बिभीतकस्त्रिलिङ्गः स्यादक्षः कर्षफलस्तु सः ।\\nकलिद्रुमो भूतवासस्तथा कलियुगालयः ॥",
+      "बिभीतकं स्वादुपाकं कषायं कफपित्तनुत् ।\\nउष्णवीर्यं हिमस्पर्शं भेदनं कासनाशनम् ॥",
+      "रूक्षं नेत्रहितं केश्यं कृमिवैस्वर्यनाशनम् ।\\nबिभीतमज्जा तृट्चर्दिकफवातहरो लघुः ।\\nकषायो मदकृच्चाथ धात्रीमज्जाऽपि तद्गुणः ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga, verses 33–34 in the searchable recension; edition numbering may vary."
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, हरीतक्यादिवर्ग, विभीतक ३३–३५ (डिजिटल पाठों में अंकन-भेद मिलता है)"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.१३ (विरेचनोपग-गण)",
+      "चरकसंहिता, सूत्रस्थान २७.१४८",
+      "चरकसंहिता, चिकित्सास्थान १.३.४१–४२ (त्रिफला-रसायन)",
+      "चरकसंहिता, चिकित्सास्थान १८.९२–९३ (विभीतक युक्त बहुद्रव्य लेह; विशिष्ट योग)"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas",

@@ -17,10 +17,12 @@
       "Telugu: Vayuvidangalu"
     ],
     "synonyms": [
-      "Krimighna",
-      "Jantughna",
-      "Vellaja",
-      "Amogha"
+      "कृमिघ्नः",
+      "जन्तुनाशनः",
+      "तण्डुलः",
+      "वेल्लम्",
+      "अमोघा",
+      "चित्रतण्डुलः"
     ]
   },
   "classification": {
@@ -101,7 +103,7 @@
       "Deepana"
     ],
     "dose": "Churna 5–10 g (API)",
-    "anupana": "Madhu (honey) in Krimi",
+    "anupana": "",
     "duration": "",
     "precautions": "Use authenticated fruit; concentrated preparations require qualified guidance.",
     "contraindications": "Pregnancy (antifertility activity reported), Pitta-predominant states and debility."
@@ -128,12 +130,17 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "विडङ्गं कटु तीक्ष्णोष्णं रूक्षं वह्निकरं लघु।\nशूलाध्मानोदरश्लेष्मकृमिवातविबन्धनुत्॥"
+      "पुंसि क्लीबे विडङ्गं स्यात्कृमिघ्नो जन्तुनाशनः ।\nतण्डुलश्च तथा वेल्लममोघा चित्रतण्डुलः ॥",
+      "विडङ्गं कटु तीक्ष्णोष्णं रूक्षं वह्निकरं लघु ।\nशूलाध्मानोदरश्लेष्मकृमिवातविबन्धनुत् ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga"
+      "भावप्रकाशनिघण्टु, हरीतक्यादिवर्ग, विडङ्ग १००–१०१ (ई-निघण्टु/CCRAS-आधारित क्रम)"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान २.२३",
+      "चरकसंहिता, सूत्रस्थान २५.४०",
+      "चरकसंहिता, चिकित्सास्थान १.२.९"
+    ],
     "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

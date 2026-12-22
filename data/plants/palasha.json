@@ -16,10 +16,14 @@
       "Trivrita"
     ],
     "synonyms": [
-      "Kimshuka",
-      "Raktapushpaka",
-      "Brahmavriksha",
-      "Triparna"
+      "किंशुक",
+      "पर्ण",
+      "यज्ञिय",
+      "रक्तपुष्पक",
+      "क्षारश्रेष्ठ",
+      "वातपोथ",
+      "ब्रह्मवृक्ष",
+      "समिद्वर"
     ]
   },
   "classification": {
@@ -129,13 +133,18 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "पलाशः किंशुकः पर्णो याज्ञिको रक्तपुष्पकः ।\nक्षारश्रेष्ठो वातपोथो ब्रह्मवृक्षः समिद्वरः ॥"
+      "पलाशः किंशुकः पर्णो यज्ञियो रक्तपुष्पकः ।\nक्षारश्रेष्ठो वातपोथो ब्रह्मवृक्षः समिद्वरः ॥ ४९ ॥",
+      "पलाशो दीपनो वृष्यः सरोष्णो व्रणगुल्मजित् ।\nभग्नसन्धानकृद् दोषग्रहण्यर्शः क्रिमीन् हरेत् ॥ ५० ॥",
+      "तत्पुष्पं स्वादु पाके तु कटु तिक्तं कषायकम् ॥ ५१ ॥\nवातलं कफपित्तास्रकृच्छ्रजिद् ग्राहि शीतलम् ।\nतृड्दाहशमकं वातरक्तकुष्ठहरं परम् ॥ ५२ ॥",
+      "फलं लघूष्णं मेहार्शःकृमिवातकफापहम् ।\nविपाके कटुकं रूक्षं कुष्ठं गुल्मोदरप्रणुत् ॥ ५३ ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Vatadi Varga (Palasha passage)"
+      "भावप्रकाशनिघण्टु, वातादिवर्ग, पलाश-प्रसंग ४९–५३ (MIU डिजिटल पाठ; मुद्रित संस्करण से मिलान नहीं)।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान २/१३ — उदावर्त/विबन्ध में आस्थापन-बस्ति हेतु द्रव्य-सूची में पलाश का उल्लेख; सामान्य अनुपान नहीं।"
+    ],
+    "shloka_reference_status": "MIU digital text quoted for verses 49–53; verse 49 differs from the project reading याज्ञिको; printed edition not checked.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

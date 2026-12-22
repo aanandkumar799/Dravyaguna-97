@@ -4,7 +4,7 @@
   "identity": {
     "name": "Vasa",
     "sanskrit_name": "वासा",
-    "transliteration": "Vāsā",
+    "transliteration": "",
     "botanical_name": "Adhatoda vasica Nees (syn. Justicia adhatoda L.)",
     "family": "Acanthaceae",
     "english_name": "Malabar Nut",
@@ -17,11 +17,11 @@
       "Malayalam: Adalodakam"
     ],
     "synonyms": [
-      "Vasaka",
-      "Vasika",
-      "Simhasya",
-      "Vajidanta",
-      "Bhishagmata"
+      "वासक",
+      "वासिका",
+      "सिंहास्य",
+      "वाजिदन्ता",
+      "भिषङ्माता"
     ]
   },
   "classification": {
@@ -108,7 +108,7 @@
       "Jwarahara"
     ],
     "dose": "Patra swarasa 10–20 ml; Mula kwatha 40–80 ml; Pushpa swarasa 10–20 ml",
-    "anupana": "Madhu (honey), especially with Vasa swarasa in Kasa and Raktapitta",
+    "anupana": "मधु (वासकस्वरस के साथ; विशेषतः रक्तपित्त तथा पित्त-कफजन्य कास के संदर्भ में)",
     "duration": "",
     "precautions": "Generally well tolerated in usual doses; the alkaloid vasicine has uterotonic (oxytocic) activity, so avoid in pregnancy. Large doses of swarasa may cause nausea and vomiting.",
     "contraindications": "Pregnancy; caution in Vata-predominant dry cough and in very weak patients because the drug is Ruksha and Sheeta."
@@ -131,11 +131,22 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [
-      "Vasa passage around verses 68–69 in the searchable PDF; OCR is imperfect, so exact Devanagari quotation is intentionally not imported."
+    "shlokas": [
+      "वासको वाशिका वासा भिषङ्माता च सिंहिका । सिंहास्यो वाजिदन्ता स्यादाटरूषोऽटरूषकः । आटरूषो वृषस्ताम्रः सिंहपर्णश्च स स्मृतः ॥ ७७ ॥\nसंदर्भ: भावप्रकाश निघण्टु, गुडूच्यादिवर्ग ७७।",
+      "वासको वातकृत्स्वर्यः कफपित्तास्रनाशनः । तिक्तस्तुवरको हृद्यो लघुशीतस्तृडर्तिहृत् । श्वासकासज्वरच्छर्दिमेहकुष्ठक्षयापहः ॥ ७८ ॥\nसंदर्भ: भावप्रकाश निघण्टु, गुडूच्यादिवर्ग ७८।"
     ],
-    "samhita_references": [],
+    "nighantu_references": [
+      "कैयदेवनिघण्टु, ओषधिवर्ग १२–१५",
+      "धन्वन्तरिनिघण्टु, गुडूच्यादिवर्ग २४–२५",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग ७७–७८",
+      "मदनपालनिघण्टु, अभयादिवर्ग ३६–३७",
+      "राजनिघण्टु, शताह्वादिवर्ग ४७–४९",
+      "सोढलनिघण्टु, गुडूच्यादिवर्ग ११२–११३"
+    ],
+    "samhita_references": [
+      "अष्टाङ्गहृदय, चिकित्सास्थान २.२४–२५",
+      "शार्ङ्गधरसंहिता, मध्यखण्ड २.१.८"
+    ],
     "shloka_reference_status": "needs_text_level_verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -225,7 +236,7 @@
     ],
     "useful_part": "leaf",
     "dose": "Patra swarasa 10–20 ml; Mula kwatha 40–80 ml; Pushpa swarasa 10–20 ml",
-    "anupana": "Madhu (honey), especially with Vasa swarasa in Kasa and Raktapitta",
+    "anupana": "मधु (वासकस्वरस के साथ; विशेषतः रक्तपित्त तथा पित्त-कफजन्य कास के संदर्भ में)",
     "key_precautions": [
       "Avoid in pregnancy (uterotonic)",
       "Large doses may cause nausea",

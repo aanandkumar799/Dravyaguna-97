@@ -106,7 +106,7 @@
       "Udarahara"
     ],
     "dose": "Mula churna 1–3 g (API); for virechana 3–6 g",
-    "anupana": "Ushna jala or Triphala kwatha (for Virechana)",
+    "anupana": "सामान्य अनुपान सत्यापित नहीं। चरकसंहिता, कल्पस्थान ७.१४ के विशिष्ट लवण-नागर-त्रिवृत्-चूर्ण विरेचन-योग में उष्णाम्बु दिया गया है; इसे सार्वत्रिक अनुपान न मानें। त्रिफला-क्वाथ का त्रिवृत् के सामान्य अनुपान के रूप में प्रमाण यहाँ सत्यापित नहीं हुआ।",
     "duration": "",
     "precautions": "Purgative drug: give only after assessing Koshtha, Agni and Bala; use under supervision for Virechana. Excess use can cause dehydration, weakness and Vata aggravation (Trivrit is Vatala).",
     "contraindications": "Pregnancy, children, the elderly and debilitated, Atisara and Grahani, Gudabhramsha, rectal bleeding, recent fever with debility, and dehydration."
@@ -127,12 +127,18 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "श्वेता त्रिवृद्रेचनी स्यात्स्वाद्वी उष्णा समीरजित् ।\nरूक्षा पित्तज्वरश्लेष्मपित्तशोथोदरापहा ॥"
+      "श्वेता त्रिवृता भण्डी स्यात् त्रिवृता त्रिपुटापि च । सर्वानुभूतिः सरला निशोत्रा रेचनीति च ॥",
+      "श्वेता त्रिवृद्रेचनी स्यात्स्वादुरुष्णा समीरहृत् । रूक्षा पित्तज्वरश्लेष्मपित्तशोथोदरापहा ॥",
+      "त्रिवृत्श्यामार्द्धचन्द्रा च पालिन्दी च सुषेणिका । मसूरविदला कोलकैषिका कालमेषिका ॥",
+      "श्यामा त्रिवृत्ततो हीनगुणा तीव्रविरेचिनी । मूर्च्छादाहमदभ्रान्तिकण्ठोत्कर्षणकारिणी ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga; verse numbering varies by edition and should be checked"
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग, श्वेतात्रिवृत् तथा श्यामात्रिवृत्, श्लोक १६५–१६८ (NIIMH/e-Nighantu क्रम)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, कल्पस्थान ७.३–६ — त्रिवृत्-मूल को विरेचन के लिए श्रेष्ठ बताकर इसके पर्याय, गुण, कर्म, भेद और कल्प का वर्णन।",
+      "चरकसंहिता, कल्पस्थान ७.१४ — सैन्धवादि लवण, नागर और त्रिवृत्-चूर्ण के विशिष्ट योग को उष्णाम्बु के साथ लेने का निर्देश।"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

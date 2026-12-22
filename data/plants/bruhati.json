@@ -16,12 +16,16 @@
       "Kannada: Heggulla, Gulla"
     ],
     "synonyms": [
-      "Mahati",
-      "Simhi",
-      "Vartaki",
-      "Kshudrabhantaki",
-      "Rashtrika",
-      "Kuli"
+      "वार्ताकी",
+      "क्षुद्रभण्टाकी",
+      "महती",
+      "बृहती",
+      "कुली",
+      "हिङ्गुली",
+      "राष्ट्रिका",
+      "सिंही",
+      "महोष्ट्री",
+      "दुष्प्रधर्षिणी"
     ]
   },
   "classification": {
@@ -128,10 +132,24 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shlokas": [
+      "वार्ताकी क्षुद्रभण्टाकी महती बृहती कुली ।\nहिङ्गुली राष्ट्रिका सिंही महोष्ट्री दुष्प्रधर्षिणी ॥३१॥",
+      "बृहती ग्राहिणी हृद्या पाचनी कफवातहृत् ।\nकटुतिक्तास्यवैरस्यमलारोचकनाशिनी ।\nउष्णा कटुज्वरश्वासशूलकासाग्निमान्द्यजित् ॥३२॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाशनिघण्टु, गुडूच्यादिवर्ग ३१–३२; edition numbering may vary.",
+      "कैयदेवनिघण्टु, ओषधिवर्ग ४९–५१",
+      "धन्वन्तरिनिघण्टु, गुडूच्यादिवर्ग १०६–१०७",
+      "मदनपालनिघण्टु, अभयादिवर्ग ६५–६६",
+      "राजनिघण्टु, शताह्वादिवर्ग २३–२५",
+      "सोढलनिघण्टु, गुडूच्यादिवर्ग १४३–१४४"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान — अङ्गमर्दप्रशमन, हिक्कानिग्रहण, कण्ठ्य और शोथहर महाकषाय समूह-सन्दर्भ",
+      "सुश्रुतसंहिता — बृहत्यादिगण और लघुपञ्चमूल समूह-सन्दर्भ",
+      "चरकसंहिता, चिकित्सास्थान १९/२६ — वातज अतिसारगण में बृहती"
+    ],
+    "shloka_reference_status": "Bhavaprakasha verses 31–32 and listed Samhita group passages added from dossier; numbering may vary.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

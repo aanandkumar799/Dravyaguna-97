@@ -100,7 +100,7 @@
       "Stambhana",
       "Kandughna"
     ],
-    "dose": "Bark/seed powder: 3–6 g; decoction: 50–100 ml, with preparation-specific variation. Use an authoritative formulation reference for prescribing.",
+    "dose": "",
     "anupana": "",
     "duration": "",
     "precautions": "Authenticate the species and distinguish Kutaja bark from Indrayava seed. Persistent or severe diarrhoea requires appropriate clinical assessment.",
@@ -132,9 +132,14 @@
       "कुटजः कटुको रूक्षो दीपनस्तुवरो हिमः ।\nअर्शोऽतिसारपित्तास्रकफतृष्णामकुष्ठनुत् ॥१०२॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Guduchyadi Varga, 101–102 (Vishvasa recension; edition numbering may vary)"
+      "भावप्रकाशनिघण्टुः, पूर्वखण्ड, गुडूच्यादिवर्ग, कुटज, श्लोक १०१–१०२ (Vishvasa searchable text; एक अन्य पाठ में ११६–११७; संस्करणानुसार अंकन/पाठभेद)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.६–७ — कुटज आरग्वधादि गण में।",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.२६–२८, विशेषतः ३८.२७ — हरिद्रादि गण में कुटज-बीज।",
+      "चरकसंहिता, सूत्रस्थान ४.४ — कुटज के १८ वमन-योगों की गणना; यह सामान्य मात्रा-निर्देश नहीं।",
+      "चरकसंहिता, सूत्रस्थान ४.११ — कुटज अर्शोघ्न और कण्डूघ्न समूहों में।"
+    ],
     "shloka_reference_status": "corrected_from_unverified_submission",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -215,8 +220,8 @@
       "Krimi"
     ],
     "useful_part": "stem bark / Indrayava seed",
-    "dose": "3–6 g powder or 50–100 ml decoction are reported in the referenced educational source; verify formulation-specific dosing.",
-    "anupana": "Preparation-specific",
+    "dose": "",
+    "anupana": "",
     "key_precautions": [
       "Authenticate plant material",
       "Differentiate bark from Indrayava seed",

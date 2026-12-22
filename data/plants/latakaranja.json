@@ -15,9 +15,13 @@
       "Vajrabijaka"
     ],
     "synonyms": [
-      "Kuberakshi",
-      "Kanta Karanja",
-      "Vajrabijaka"
+      "लताकरञ्ज",
+      "दुःस्पर्श",
+      "वीरास्य",
+      "वज्रवीरक",
+      "धनदाक्ष",
+      "कण्टफल",
+      "कुबेराक्ष"
     ]
   },
   "classification": {
@@ -111,10 +115,17 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
-    "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
+    "shlokas": [
+      "लताकरञ्जो दुःस्पर्शो वीरास्यो वज्रवीरकः ।\nधनदाक्षः कण्टफलः कुबेराक्षश्च सप्तधा ॥८.६२॥\nलताकरञ्जपत्त्रं तु कटूष्णं कफवातनुत् ।\nतद्बीजं दीपनं पथ्यं शूलगुल्मव्यथापहम् ॥८.६३॥"
+    ],
+    "nighantu_references": [
+      "राजनिघण्टु, शाल्मल्यादिवर्ग ८.६२–८.६३; edition numbering may vary."
+    ],
+    "samhita_references": [
+      "सुश्रुतसंहिता, सूत्रस्थान ३९/७ — वातसंशमनवर्ग; कुबेराक्षी नाम-सन्दर्भ।",
+      "सुश्रुतसंहिता, उत्तरतन्त्र ३५/३ — मुखमण्डिकाप्रतिषेध; बाल-परिषेचन में कुबेराक्षी।"
+    ],
+    "shloka_reference_status": "राजनिघण्टु शाल्मल्यादिवर्ग ८.६२–८.६३ तथा dossier में दिए सुश्रुत-सन्दर्भ जोड़े; आधुनिक species पहचान परियोजना की मौजूदा मान्यता के अनुसार यथावत।",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]

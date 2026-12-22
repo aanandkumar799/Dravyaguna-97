@@ -124,7 +124,10 @@
     "nighantu_references": [
       "Bhavaprakasha Nighantu, Karpuradi Varga, verses 48–49 in the searchable recension; numbering varies by edition."
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ५.७६–७७ — मुखधारण प्रसंग में जाति/जायफल का उल्लेख",
+      "चरकसंहिता, चिकित्सास्थान १७.१२५–१२८ — मुक्तादि चूर्ण; मधु-घृत इसी विशिष्ट योग का निर्देश है, सामान्य अनुपान नहीं"
+    ],
     "shloka_reference_status": "verified against searchable Bhavaprakasha text; supplied batch verse was corrected to the searchable recension",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

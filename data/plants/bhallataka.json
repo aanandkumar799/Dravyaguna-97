@@ -109,7 +109,7 @@
       "Krimighna"
     ],
     "dose": "1–2 g of shodhita drug in kshirapaka form (API).",
-    "anupana": "Milk (kshirapaka) and ghee; give with ample ghee and milk in the diet.",
+    "anupana": "",
     "duration": "",
     "precautions": "Must be used only after shodhana. The raw nut oil is a severe contact irritant producing blistering dermatitis; ghee or coconut is applied before handling. Avoid exposure to heat and sun during use and take a ghee- and milk-rich diet.",
     "contraindications": "Contraindicated in pregnancy, in children and the elderly, in Pitta-predominant persons, bleeding disorders, kidney disease and hot season; never used without shodhana."
@@ -155,9 +155,11 @@
       "भल्लातकः कषायोष्णः शुक्रलो मधुरो लघुः ।\nवातश्लेष्मोदरानाहकुष्ठार्शोग्रहणीगदान् ।\nहन्ति गुल्मज्वरश्वित्रवह्निमान्द्यकृमिव्रणान् ॥२०४॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Bhallataka passage, verses 200–204 in the Vishvasa searchable transcription; printed editions/recensions may number this passage differently."
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, हरीतक्यादिवर्ग, भल्लातक, श्लोक २००–२०४ (पाठ/संस्करणानुसार क्रम बदल सकता है)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान १, रसायनाध्याय, करप्रचितीय पाद, १३–१६ — भल्लातक-रसायन की विशिष्ट विधियाँ।"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

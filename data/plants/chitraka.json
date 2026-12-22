@@ -107,7 +107,7 @@
       "Bhedana"
     ],
     "dose": "Mula churna 1–2 g",
-    "anupana": "Takra (buttermilk), especially in Arsha and Grahani.",
+    "anupana": "",
     "duration": "",
     "precautions": "Use only after shodhana (e.g. in lime water). Fresh root is vesicant and irritant; avoid prolonged contact. Use measured doses as it is tikshna and ushna.",
     "contraindications": "Contraindicated in pregnancy (classically abortifacient), in Pitta-predominant states, Amlapitta, Raktapitta and peptic ulcer."
@@ -146,12 +146,14 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "चित्रकः कटुकः पाके वह्निकृत्पाचनो लघुः।\nरूक्षोष्णो ग्रहणीकुष्ठशोथार्शःकृमिकासनुत्।\nवातश्लेष्महरो ग्राही वातार्शःश्लेष्मपित्तहृत्॥"
+      "चित्रकोऽनलनामा च पाठी व्यालस्तथोषणः ।\nचित्रकः कटुकः पाके वह्निकृत्पाचनो लघुः ॥७०॥\n\nरूक्षोष्णो ग्रहणीकुष्ठशोथार्शःकृमिकासनुत् ।\nवातश्लेष्महरो ग्राही वातघ्नः श्लेष्मपित्तहृत् ॥७१॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Haritakyadi Varga, Verse 70-72"
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, हरीतक्यादिवर्ग, चित्रक, श्लोक ७०–७१ (SarvaKosh/मुद्रित-पाठ क्रम; CCRAS/e-Nighantu में ६४; पाठ/संस्करणानुसार क्रम बदल सकता है)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.९ — चित्रक लेखनीय, भेदनीय तथा दीपनीय गणों में; चिकित्सास्थान १४.७६ — अर्श-चिकित्सा में चित्रकमूलत्वक्-लेपित घट में उत्पन्न तक्र/दधि की विशिष्ट विधि।"
+    ],
     "shloka_reference_status": "corrected_2026-10-28; verify against printed Bhavaprakasha Nighantu",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

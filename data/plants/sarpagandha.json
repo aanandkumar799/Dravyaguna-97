@@ -105,7 +105,7 @@
       "Vedanasthapana",
       "Kamoddepaka"
     ],
-    "dose": "Mula churna 1–2 g (API)",
+    "dose": "मूल-चूर्ण १–२ ग्राम (API Part I, Vol. V, पृ. १६६; वयस्कों के लिए सामान्य मार्गदर्शन)।",
     "anupana": "",
     "duration": "",
     "precautions": "Potent drug with strong central and cardiovascular depressant action; use the root only under qualified supervision and in the API dose (1–2 g churna). Avoid self-medication and long unsupervised use; may cause nasal congestion, drowsiness, bradycardia and low mood. Not to be combined with conventional antihypertensives or sedatives without medical advice.",
@@ -139,13 +139,15 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "सर्पगन्धा तिक्तरसा रूक्षोष्णा कफवातहृत्।\nनिद्राप्रदा मदघ्नी च रक्तचापविनाशिनी॥"
+      "नाकुली सुरसा नागसुगन्धा गन्धनाकुली ।\nनकुलेष्टा भुजङ्गाक्षी सर्पाङ्गी विषनाशिनी ॥\nसंदर्भ: भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, हरीतक्यादिवर्ग, नाकुली — उपलब्ध पाठ १६५; अन्य डिजिटल पाठ १४५।\n\nनाकुली तुवरा तिक्ता कटुकोष्णा विनाशयेत् ।\nभोगिलूतावृश्चिकाखुविषज्वरकृमिव्रणान् ॥\nसंदर्भ: वही नाकुली-प्रसंग — उपलब्ध पाठ १६६; अन्य डिजिटल पाठ १४६। आधुनिक प्रजाति-तादात्म्य अनिश्चित।\n\nनाकुली सर्पगन्धा च सुगन्धा रक्तपत्त्रिका ।\nईश्वरी नागगन्धा चाप्यहिभुक् स्वरसा तथा ।\nसर्पादनी व्यालगन्धा ज्ञेया चेति दशाह्वया ॥\nसंदर्भ: राजनिघण्टु, मूलकादिवर्ग, ७/९३। यह ग्रंथीय नाम-संबंध है; आधुनिक प्रजाति की पहचान नहीं।\n\nगोलोमी चाजलोमी च भूतकेशी जटा तथा ।\nकुक्कुटा सर्पगन्धा च तथा काणविकाणिके ॥\nसंदर्भ: सुश्रुतसंहिता, उत्तरतन्त्र ६०/४७ — रक्षोघ्न-द्रव्यसमूह; आधुनिक प्रजाति-तादात्म्य अनिश्चित।"
     ],
     "nighantu_references": [
-      "Dravyaguna Vigyan (P.V. Sharma), Modern Compilation Reference, N/A"
+      "भावप्रकाशनिघण्टु, हरीतक्यादिवर्ग, नाकुली १६५–१६६ (अन्य डिजिटल पाठ १४५–१४६); राजनिघण्टु, मूलकादिवर्ग ७/९३। नाकुली/सर्पगन्धा का ग्रंथीय सम्बन्ध मिलता है; Rauvolfia serpentina से पहचान विवादित।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "A. Directly verified classical reference",
+    "samhita_references": [
+      "सुश्रुतसंहिता, उत्तरतन्त्र ६०/४७ — रक्षोघ्न समूह में सर्पगन्धा का नाम; आधुनिक प्रजाति से तादात्म्य निश्चित नहीं। चरक चिकित्सास्थान २३/२१२–२१४ को पुष्ट सर्पगन्धा-सन्दर्भ न मानें; वहाँ टीका नाकुली को रास्ना बताती है।"
+    ],
+    "shloka_reference_status": "Classical passages cited; modern botanical identity uncertain",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ],

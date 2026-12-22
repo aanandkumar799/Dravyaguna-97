@@ -13,10 +13,11 @@
       "Marathi: Aghada"
     ],
     "synonyms": [
-      "Shikhari",
-      "Mayuraka",
-      "Pratyakpushpi",
-      "Kharamanjari"
+      "शिखरी",
+      "मयूरक",
+      "प्रत्यक्पुष्पी",
+      "खरमञ्जरी",
+      "अधःशल्य"
     ]
   },
   "classification": {
@@ -106,7 +107,7 @@
       "Traditional use in selected urinary and digestive indications"
     ],
     "dose": "Whole plant 20–50 g for decoction; root 5–10 g (API); Apamarga Kshara 0.5–2 g",
-    "anupana": "Not populated",
+    "anupana": "",
     "duration": "Not populated",
     "precautions": "Clinical use and dose should be formulation-specific and supervised; do not infer a dose without a qualified physician.",
     "contraindications": "No universal contraindication statement added without source-level verification."
@@ -138,9 +139,26 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "अपामार्गस्तु शिखरी ह्यधःशल्यो मयूरकः । मर्कटी दुर्ग्रहा चापि किणिही खरमञ्जरी ॥",
+      "अपामार्गः सरस्तीक्ष्णो दीपनः तिक्तकः कटुः । पाचनो रोचनश्छर्दिकफमेदोऽनिलापहः । निहन्ति हृद्रुजाध्मानकण्डूशूलोदरापचीः ॥",
+      "रक्तापामार्ग— रक्तोऽन्यो वसिरो वृत्तफलो धामार्गवोऽपि च । प्रत्यक्पर्णी केशपर्णी कथिता कपिपिप्पली ॥",
+      "अपामार्गोऽरुणो वातविष्टम्भी कफकृद्धिमः । रूक्षः पूर्वगुणैर्न्यूनः कथितो गुणवेदिभिः ॥",
+      "अपामार्गफलं स्वादु रसे पाके च दुर्जरम् । विष्टम्भि वातलं रूक्षं रक्तपित्तप्रसादनम् ॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 187",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 188",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 189",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 190",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 191"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान 2.3–6",
+      "चरकसंहिता, सूत्रस्थान 2.33",
+      "चरकसंहिता, सूत्रस्थान 4.13 (27)",
+      "सुश्रुतसंहिता, सूत्रस्थान 37.30"
+    ],
     "shloka_reference_status": "Source hub identified; exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -221,7 +239,7 @@
     ],
     "useful_part": "whole plant / pañcāṅga",
     "dose": "Whole plant 20–50 g for decoction; root 5–10 g (API); Apamarga Kshara 0.5–2 g",
-    "anupana": "Not supplied",
+    "anupana": "",
     "key_precautions": [
       "Verify botanical identity before use.",
       "Use formulation-specific dose and indication references.",

@@ -96,7 +96,7 @@
       "Vatahara"
     ],
     "dose": "Seed churna 3–6 g (API)",
-    "anupana": "Milk (Ksheera)",
+    "anupana": "",
     "duration": "",
     "precautions": "Pod hairs cause intense itching; use only cleaned seed purified (shodhana) by boiling in milk and dehusking. Seeds contain L-DOPA, which can cause nausea, insomnia and involuntary movements.",
     "contraindications": "Concurrent levodopa therapy or MAO inhibitors without supervision, history of psychosis, malignant melanoma, and pregnancy."
@@ -122,9 +122,19 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "आत्मगुप्ता कपिकच्छुः कण्डूरा प्रावृषायणी । रोमशफलशूकशिम्बी गुणैस्तस्या निबोधत ॥",
+      "कपिकच्छुर्गुणैस्तुल्या माषवत् शुक्रला गुरुः । वातपित्तहरा वृष्या बृंहणी बलवर्धनी ॥"
+    ],
+    "nighantu_references": [
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 112",
+      "भावप्रकाश निघण्टु, गुडूच्यादिवर्ग, श्लोक 113"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान 27.34",
+      "चरकसंहिता, चिकित्सास्थान 2.1.33–37",
+      "चरकसंहिता, चिकित्सास्थान 2.2.14–17"
+    ],
     "shloka_reference_status": "source-hub-added; exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
@@ -197,7 +207,7 @@
     ],
     "useful_part": "seed",
     "dose": "Seed churna 3–6 g (API)",
-    "anupana": "Milk (Ksheera)",
+    "anupana": "",
     "key_precautions": [
       "Raw seed/pod can cause irritation.",
       "L-DOPA content makes preparation-specific safety and interaction review important.",

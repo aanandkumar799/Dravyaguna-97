@@ -132,7 +132,13 @@
     "nighantu_references": [
       "Bhavaprakasha Nighantu, Haritakyadi Varga, 196–197 (SanskritDocuments/PCIMH recension; another recension numbers these 171–172)"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान २.५ — शिरोविरेचन में हरिद्रा-द्वय",
+      "चरकसंहिता, सूत्रस्थान ४.९ — महाकषाय-सूची के समूह-क्रमांक ३, १३ और १६",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.२७–२८ — हरिद्रादि-गण",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.५४–५५ — मुस्तादि-गण",
+      "सुश्रुतसंहिता, सूत्रस्थान ३८.६४–६५ — लाक्षादि-गण में हरिद्रा-द्वय"
+    ],
     "shloka_reference_status": "verified_text_location_edition_numbering_may_vary",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

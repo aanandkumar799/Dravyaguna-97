@@ -62,15 +62,17 @@
   },
   "dravya_guna": {
     "rasa": [
-      "katu",
-      "tikta"
+      "कटु",
+      "तिक्त",
+      "कषाय"
     ],
     "guna": [
-      "laghu",
-      "ruksha"
+      "तीक्ष्ण",
+      "रूक्ष",
+      "लघु"
     ],
-    "virya": "ushna",
-    "vipaka": "katu",
+    "virya": "उष्ण",
+    "vipaka": "कटु",
     "prabhava": [
       "Krimighna"
     ],
@@ -118,8 +120,8 @@
       "Hridya",
       "Rucya"
     ],
-    "dose": "API whole-plant monograph: 1–3 g powder. Preparation-specific doses should be taken from the relevant authoritative formulation.",
-    "anupana": "Madhu (honey) with swarasa",
+    "dose": "API, Part I, Vol. II: पूरे पौधे के रस १–३ मि.ली.; बीज-चूर्ण १–२ ग्राम। अलग पत्ती-मोनोग्राफ में पत्ती-चूर्ण २–३ ग्राम। ये API की सामान्य वयस्क मात्रा-सीमाएँ हैं; सूत्र-विशिष्ट मात्रा अलग हो सकती है।",
+    "anupana": "सामान्य अनुपान सत्यापित नहीं। चरकसंहिता, चिकित्सास्थान १८.११७ में केवल कफज कास के विशिष्ट प्रयोग हेतु कृष्ण सुरस-रस मधु के साथ है।",
     "duration": "",
     "precautions": "The heating and sharp qualities warrant preparation- and patient-specific use; verify dosing from an authoritative monograph or formulation.",
     "contraindications": "Pregnancy and those trying to conceive in medicinal doses, Pitta-predominant and bleeding states; caution with anticoagulant and antidiabetic medicines."
@@ -152,13 +154,17 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "तुलसी सुरसा ग्राम्या सुलभा बहुमञ्जरी ।\nअपेतराक्षसी गौरी भूतघ्नी देवदुन्दुभिः ॥५०॥",
-      "तुलसी कटुका तिक्ता हृद्योष्णा दाहपित्तकृत् ।\nदीपनी कुष्ठकृच्छ्रास्रपार्श्वरुक्कफवातजित् ।\nशुक्ला कृष्णा च तुलसी गुणैस्तुल्या प्रकीर्तिता ॥५१॥"
+      "तुलसी सुरसा ग्राम्या सुलभा बहुमञ्जरी । अपेतराक्षसी गौरी भूतघ्नी देवदुन्दुभिः ॥५०॥",
+      "तुलसी कटुका तिक्ता हृद्योष्णा दाहपित्तकृत् । दीपनी कुष्ठकृच्छ्रास्रपार्श्वरुक्कफवातजित् । शुक्ला कृष्णा च तुलसी गुणैस्तुल्या प्रकीर्तिता ॥५१॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Pushpa Varga, 50–51 (UOH/DAV recension; edition numbering may vary)"
+      "भावप्रकाशनिघण्टु, पुष्पवर्ग, तुलसी, श्लोक ५०–५१ (NIIMH/e-Nighantu क्रम)।"
     ],
-    "samhita_references": [],
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.३७ — श्वासहर समूह में सुरसा।",
+      "चरकसंहिता, सूत्रस्थान २७.१६९ — सुरस के गुण-कर्म।",
+      "चरकसंहिता, चिकित्सास्थान १८.११७ — कफज कास के विशिष्ट प्रयोग में कृष्ण सुरस-रस मधु के साथ।"
+    ],
     "shloka_reference_status": "verified_text_location_edition_numbering_may_vary",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

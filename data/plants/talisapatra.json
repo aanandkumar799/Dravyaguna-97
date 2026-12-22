@@ -14,9 +14,11 @@
       "Tamil: Talisapatri"
     ],
     "synonyms": [
-      "Patradhya",
-      "Shukodara",
-      "Dhatripatra"
+      "पत्राढ्य",
+      "शुकोदर",
+      "धात्रीपत्र",
+      "पत्राख्य",
+      "घनच्छद"
     ]
   },
   "classification": {
@@ -123,9 +125,18 @@
     }
   ],
   "classical_reference": {
-    "shlokas": [],
-    "nighantu_references": [],
-    "samhita_references": [],
+    "shlokas": [
+      "तालीसपत्रं तालीशं पत्राख्यं च शुकोदरम् । धात्रीपत्त्रं चार्कवेधं करिपत्रं घनच्छदम् ॥",
+      "नीलं नीलाम्बरं तालं तालीपत्रं तलाह्वयम् । तालीसपत्रकस्येति नामान्याहुस्त्रयोदश ॥",
+      "तालीसपत्रं तिक्तोष्णं मधुरं कफवातनुत् । कासहिक्काक्षयश्वासच्छर्दिदोषविनाशकृत् ॥",
+      "नीलोत्पलैलामञ्जिष्ठादन्तीदाडिमकेशरम् । तालीशपत्रं बृहती मालत्याः कुसुमं नवम् ॥"
+    ],
+    "nighantu_references": [
+      "राजनिघण्टु, पिप्पल्यादिवर्ग 5.182–5.184"
+    ],
+    "samhita_references": [
+      "चरकसंहिता, चिकित्सास्थान 9.36"
+    ],
     "shloka_reference_status": "exact verse/edition requires text-level verification",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"

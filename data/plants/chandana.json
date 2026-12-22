@@ -16,10 +16,12 @@
       "Bhadrashriya"
     ],
     "synonyms": [
-      "Shrikhanda",
-      "Gandhasara",
-      "Malayaja",
-      "Bhadrashriya"
+      "श्रीखण्ड",
+      "भद्रश्री",
+      "तैलपर्णिक",
+      "गन्धसार",
+      "मलयज",
+      "चन्द्रद्युति"
     ]
   },
   "classification": {
@@ -93,7 +95,7 @@
     "therapeutic_actions": [
       "Traditional Ayurvedic use is centered on cooling and aromatic heartwood preparations; exact therapeutic application should follow authoritative texts/formularies"
     ],
-    "dose": "Churna 3–6 g",
+    "dose": "",
     "anupana": "",
     "duration": "",
     "precautions": "Use authenticated Santalum album material. Do not infer dosing or treatment of urinary/skin disease without a qualified physician.",
@@ -127,13 +129,22 @@
   ],
   "classical_reference": {
     "shlokas": [
-      "चन्दनं शीतलं रूक्षं तिक्तमाह्लादनं लघु ।\nश्रमशोषविषश्लेष्मतृष्णापित्तास्रदाहनुत् ॥"
+      "चन्दनं शीतलं रूक्षं तिक्तमाह्लादनं लघु ।\nश्रमशोषविषश्लेष्मतृष्णापित्तास्रदाहनुत् ॥",
+      "स्वादे तिक्तं कषे पीतं छेदे रक्तं तनौ सितम् ।\nग्रन्थिकोटरसंयुक्तं चन्दनं श्रेष्ठमुच्यते ॥",
+      "श्रीखण्डं चन्दनं न स्त्री भद्रश्रीस्तैलपर्णिकः ।\nगन्धसारो मलयजस्तथा चन्द्रद्युतिश्च सः ॥"
     ],
     "nighantu_references": [
-      "Bhavaprakasha Nighantu, Karpuradi Varga"
+      "भावप्रकाशनिघण्टु, पूर्वखण्ड, मिश्रप्रकरण, कर्पूरादिवर्ग, चन्दन: गुण-पद्य १२/१३, पर्याय-पद्य ११/१०; डिजिटल पाठों में श्लोक-संख्या और कुछ शब्दरूप अलग हैं। मुद्रित संस्करण से मिलान नहीं हुआ।"
     ],
-    "samhita_references": [],
-    "shloka_reference_status": "added_2026-10-28; verify against printed Bhavaprakasha Nighantu",
+    "samhita_references": [
+      "चरकसंहिता, सूत्रस्थान ४.१० — वर्ण्य-महाकषाय, सदस्य ८",
+      "चरकसंहिता, सूत्रस्थान ४.११ — कण्डूघ्न-महाकषाय, सदस्य १४",
+      "चरकसंहिता, सूत्रस्थान ४.११ — विषघ्न-महाकषाय, सदस्य १६",
+      "चरकसंहिता, सूत्रस्थान ४.१४ — तृष्णानिग्रहण-महाकषाय, सदस्य २९",
+      "चरकसंहिता, सूत्रस्थान ४.१७ — दाहप्रशमन-महाकषाय, सदस्य ४१",
+      "चरकसंहिता, सूत्रस्थान ४.१७ — अङ्गमर्दप्रशमन-महाकषाय, सदस्य ४४"
+    ],
+    "shloka_reference_status": "Cited digital recensions differ in verse numbering and some readings; printed edition not checked.",
     "reference_hubs": [
       "TDU Indian Medicinal Plants Database — Shlokas"
     ]
@@ -208,7 +219,7 @@
       "Kushta"
     ],
     "useful_part": "heartwood",
-    "dose": "Churna 3–6 g",
+    "dose": "",
     "anupana": "",
     "key_precautions": [
       "Authenticate Santalum album material.",
