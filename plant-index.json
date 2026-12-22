@@ -1406,7 +1406,7 @@
       "virya": "Ushna",
       "vipaka": "Katu",
       "useful_part": [
-        "glandular powder of fruit"
+        "फलस्य ग्रन्थिचूर्णम्"
       ],
       "search_text": "Kampillaka कम्पिल्लक Kampillaka Mallotus philippensis (Lam.) Müll.Arg. Euphorbiaceae Kamala Tree कमाला kampillaka"
     },
@@ -1865,8 +1865,8 @@
       "virya": "anushnasheeta",
       "vipaka": "madhura",
       "useful_part": [
-        "dried fruit (Phala)",
-        "root (Pippalimula)"
+        "फल-गुच्छा/फल",
+        "मूल"
       ],
       "search_text": "Pippali पिप्पली Pippalī Piper longum L. Piperaceae Long Pepper पीपल / पिपली pippali"
     },
@@ -1982,24 +1982,24 @@
       "category": "NCISM-97",
       "name": "Sairayak",
       "sanskrit_name": "सैरेयक",
-      "transliteration": "Saireyaka",
+      "transliteration": "",
       "botanical_name": "Barleria prionitis L.",
       "family": "Acanthaceae",
       "english_name": "Porcupine Flower",
       "rasa": [
-        "Tikta",
-        "Madhura"
+        "तिक्त",
+        "मधुर"
       ],
       "guna": [
-        "Laghu",
-        "Snigdha"
+        "लघु",
+        "स्निग्ध"
       ],
-      "virya": "Ushna",
-      "vipaka": "Katu",
+      "virya": "उष्ण",
+      "vipaka": "कटु",
       "useful_part": [
         "root/whole plant"
       ],
-      "search_text": "Sairayak सैरेयक Saireyaka Barleria prionitis L. Acanthaceae Porcupine Flower कटसरैया sairayak"
+      "search_text": "Sairayak सैरेयक  Barleria prionitis L. Acanthaceae Porcupine Flower कटसरैया sairayak"
     },
     {
       "id": "sariva",
@@ -2032,24 +2032,24 @@
       "category": "NCISM-97",
       "name": "Shallaki",
       "sanskrit_name": "शल्लकी",
-      "transliteration": "Shallaki",
+      "transliteration": "",
       "botanical_name": "Boswellia serrata Roxb. ex Colebr.",
       "family": "Burseraceae",
       "english_name": "Indian Olibanum",
       "rasa": [
-        "Kashaya",
-        "Tikta"
+        "कषाय",
+        "तिक्त"
       ],
       "guna": [
-        "Laghu",
-        "Ruksha"
+        "लघु",
+        "रूक्ष"
       ],
-      "virya": "Sheeta",
-      "vipaka": "Katu",
+      "virya": "शीत",
+      "vipaka": "कटु",
       "useful_part": [
         "oleo-gum-resin"
       ],
-      "search_text": "Shallaki शल्लकी Shallaki Boswellia serrata Roxb. ex Colebr. Burseraceae Indian Olibanum सलाई shallaki"
+      "search_text": "Shallaki शल्लकी  Boswellia serrata Roxb. ex Colebr. Burseraceae Indian Olibanum सलाई shallaki"
     },
     {
       "id": "shalmali-mocharasa",
@@ -2057,28 +2057,28 @@
       "category": "NCISM-97",
       "name": "Shalmali (Mocharasa)",
       "sanskrit_name": "शाल्मली (मोचरस)",
-      "transliteration": "Shalmali Mocharasa",
+      "transliteration": "",
       "botanical_name": "Bombax ceiba L.",
       "family": "Malvaceae",
       "english_name": "Silk Cotton Tree Resin",
       "rasa": [
-        "madhura",
-        "kashaya"
+        "मधुर",
+        "कषाय"
       ],
       "guna": [
-        "guru",
-        "snigdha",
-        "picchila"
+        "गुरु",
+        "स्निग्ध",
+        "पिच्छिल"
       ],
-      "virya": "sheeta",
-      "vipaka": "madhura",
+      "virya": "शीत",
+      "vipaka": "मधुर",
       "useful_part": [
         "gum (Mocharasa)",
         "bark",
         "flower",
         "root"
       ],
-      "search_text": "Shalmali (Mocharasa) शाल्मली (मोचरस) Shalmali Mocharasa Bombax ceiba L. Malvaceae Silk Cotton Tree Resin सेमल shalmali-mocharasa"
+      "search_text": "Shalmali (Mocharasa) शाल्मली (मोचरस)  Bombax ceiba L. Malvaceae Silk Cotton Tree Resin सेमल shalmali-mocharasa"
     },
     {
       "id": "shankhapushpi",
@@ -2240,15 +2240,17 @@
       "family": "Lamiaceae",
       "english_name": "Holy Basil / Sacred Basil",
       "rasa": [
-        "katu",
-        "tikta"
+        "कटु",
+        "तिक्त",
+        "कषाय"
       ],
       "guna": [
-        "laghu",
-        "ruksha"
+        "तीक्ष्ण",
+        "रूक्ष",
+        "लघु"
       ],
-      "virya": "ushna",
-      "vipaka": "katu",
+      "virya": "उष्ण",
+      "vipaka": "कटु",
       "useful_part": [
         "leaf",
         "whole plant"
@@ -2338,7 +2340,7 @@
       "category": "NCISM-97",
       "name": "Varuna",
       "sanskrit_name": "वरुण",
-      "transliteration": "Varuna",
+      "transliteration": "",
       "botanical_name": "Crataeva nurvala Buch.-Ham.",
       "family": "Capparaceae",
       "english_name": "Three-leaved Caper",
@@ -2355,7 +2357,7 @@
       "useful_part": [
         "stem bark"
       ],
-      "search_text": "Varuna वरुण Varuna Crataeva nurvala Buch.-Ham. Capparaceae Three-leaved Caper बरना varuna"
+      "search_text": "Varuna वरुण  Crataeva nurvala Buch.-Ham. Capparaceae Three-leaved Caper बरना varuna"
     },
     {
       "id": "vasa",
@@ -2363,7 +2365,7 @@
       "category": "NCISM-97",
       "name": "Vasa",
       "sanskrit_name": "वासा",
-      "transliteration": "Vāsā",
+      "transliteration": "",
       "botanical_name": "Adhatoda vasica Nees (syn. Justicia adhatoda L.)",
       "family": "Acanthaceae",
       "english_name": "Malabar Nut",
@@ -2382,7 +2384,7 @@
         "root",
         "flowers"
       ],
-      "search_text": "Vasa वासा Vāsā Adhatoda vasica Nees (syn. Justicia adhatoda L.) Acanthaceae Malabar Nut अडूसा vasa"
+      "search_text": "Vasa वासा  Adhatoda vasica Nees (syn. Justicia adhatoda L.) Acanthaceae Malabar Nut अडूसा vasa"
     },
     {
       "id": "vatsanabha",
@@ -2405,7 +2407,7 @@
         "vyavayi"
       ],
       "virya": "ushna",
-      "vipaka": "katu",
+      "vipaka": "madhura",
       "useful_part": [
         "Purified Tuberous Root (Shodhita Kanda)"
       ],
